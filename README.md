@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 60.8 °F |
-| Feels Like | 60.1 °F |
-| Humidity | 82% |
-| Wind | 5.5 mph |
+| Temperature | 70.3 °F |
+| Feels Like | 71.1 °F |
+| Humidity | 66% |
+| Wind | 4.7 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -36,81 +36,39 @@ Location: St. Petersburg, Florida
 ---
 
 ## 🏀 NBA
-**Miami Heat** vs **New York Knicks**  
-Status: Final  
-Time: 2026-11-28T00:00Z  
-Venue: Madison Square Garden  
-Location: New York, NY  
+**Orlando Magic** vs **Washington Wizards**  
+Status: Scheduled  
+Time: 2026-11-28T22:00Z  
+Venue: Capital One Arena  
+Location: Washington, DC  
 
 ---
-**Milwaukee Bucks** vs **Detroit Pistons**  
-Status: Final  
-Time: 2026-11-28T00:30Z  
-Venue: Little Caesars Arena  
-Location: Detroit, MI  
+**Brooklyn Nets** vs **Charlotte Hornets**  
+Status: Scheduled  
+Time: 2026-11-28T23:00Z  
+Venue: Spectrum Center  
+Location: Charlotte, NC  
 
 ---
-**Philadelphia 76ers** vs **Indiana Pacers**  
-Status: Final  
-Time: 2026-11-28T00:30Z  
-Venue: Gainbridge Fieldhouse  
-Location: Indianapolis, IN  
+**Indiana Pacers** vs **Chicago Bulls**  
+Status: Scheduled  
+Time: 2026-11-29T01:00Z  
+Venue: United Center  
+Location: Chicago, IL  
 
 ---
-**Brooklyn Nets** vs **Toronto Raptors**  
-Status: Final  
-Time: 2026-11-28T00:30Z  
-Venue: Scotiabank Arena  
-Location: Toronto, ON  
+**Oklahoma City Thunder** vs **Milwaukee Bucks**  
+Status: Scheduled  
+Time: 2026-11-29T01:00Z  
+Venue: Fiserv Forum  
+Location: Milwaukee, WI  
 
 ---
-**Atlanta Hawks** vs **Boston Celtics**  
-Status: Final  
-Time: 2026-11-28T01:00Z  
-Venue: TD Garden  
-Location: Boston, MA  
-
----
-**Memphis Grizzlies** vs **Minnesota Timberwolves**  
-Status: Final  
-Time: 2026-11-28T01:30Z  
-Venue: Target Center  
-Location: Minneapolis, MN  
-
----
-**Dallas Mavericks** vs **Phoenix Suns**  
-Status: Final  
-Time: 2026-11-28T02:00Z  
-Venue: Mortgage Matchup Center  
-Location: Phoenix, AZ  
-
----
-**Los Angeles Lakers** vs **San Antonio Spurs**  
-Status: Final  
-Time: 2026-11-28T02:30Z  
-Venue: Frost Bank Center  
-Location: San Antonio, TX  
-
----
-**Denver Nuggets** vs **Utah Jazz**  
-Status: Final  
-Time: 2026-11-28T02:30Z  
-Venue: Delta Center  
-Location: Salt Lake City, UT  
-
----
-**New Orleans Pelicans** vs **LA Clippers**  
-Status: Final  
-Time: 2026-11-28T02:30Z  
-Venue: Intuit Dome  
-Location: Inglewood, CA  
-
----
-**Golden State Warriors** vs **Portland Trail Blazers**  
-Status: Final  
-Time: 2026-11-28T02:30Z  
-Venue: Moda Center  
-Location: Portland, OR  
+**Philadelphia 76ers** vs **Houston Rockets**  
+Status: Scheduled  
+Time: 2026-11-29T01:30Z  
+Venue: Toyota Center (Houston)  
+Location: Houston, TX  
 
 ---
 
@@ -234,7 +192,7 @@ Location: Tampa, FL
 
 | Item | Value |
 |---|---|
-| Last update | November 28, 2026 at 08:32 AM |
+| Last update | November 28, 2026 at 08:40 PM |
 | Daily location | Miami |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

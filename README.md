@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 70.3 °F |
-| Feels Like | 71.1 °F |
-| Humidity | 66% |
-| Wind | 4.7 mph |
+| Temperature | 63.8 °F |
+| Feels Like | 63.5 °F |
+| Humidity | 76% |
+| Wind | 5.3 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -37,14 +37,14 @@ Location: St. Petersburg, Florida
 
 ## 🏀 NBA
 **Orlando Magic** vs **Washington Wizards**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-11-28T22:00Z  
 Venue: Capital One Arena  
 Location: Washington, DC  
 
 ---
 **Brooklyn Nets** vs **Charlotte Hornets**  
-Status: Scheduled  
+Status: Halftime  
 Time: 2026-11-28T23:00Z  
 Venue: Spectrum Center  
 Location: Charlotte, NC  
@@ -192,7 +192,7 @@ Location: Tampa, FL
 
 | Item | Value |
 |---|---|
-| Last update | November 28, 2026 at 08:40 PM |
+| Last update | November 29, 2026 at 12:12 AM |
 | Daily location | Miami |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Miami, Florida
+### Atlanta, Georgia
 
 🇺🇸 USA
 
@@ -16,11 +16,11 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 76.4 °F |
-| Feels Like | 84.0 °F |
-| Humidity | 87% |
-| Wind | 3.8 mph |
-| Precipitation | 0.0 in |
+| Temperature | 58.4 °F |
+| Feels Like | 52.4 °F |
+| Humidity | 94% |
+| Wind | 19.2 mph |
+| Precipitation | 0.02 in |
 
 ---
 
@@ -142,56 +142,56 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **Miami Heat** vs **Cleveland Cavaliers**  
-Status: In Progress  
+Status: Final  
 Time: 2026-11-29T20:30Z  
 Venue: Rocket Arena  
 Location: Cleveland, OH  
 
 ---
 **Los Angeles Lakers** vs **Memphis Grizzlies**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-11-29T21:00Z  
 Venue: FedExForum  
 Location: Memphis, TN  
 
 ---
 **Boston Celtics** vs **San Antonio Spurs**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-11-29T21:00Z  
 Venue: Frost Bank Center  
 Location: San Antonio, TX  
 
 ---
 **Phoenix Suns** vs **Utah Jazz**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-11-29T22:00Z  
 Venue: Delta Center  
 Location: Salt Lake City, UT  
 
 ---
 **Orlando Magic** vs **Detroit Pistons**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-11-29T23:00Z  
 Venue: Little Caesars Arena  
 Location: Detroit, MI  
 
 ---
 **Atlanta Hawks** vs **New York Knicks**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-11-29T23:00Z  
 Venue: Madison Square Garden  
 Location: New York, NY  
 
 ---
 **Denver Nuggets** vs **Toronto Raptors**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-11-29T23:00Z  
 Venue: Scotiabank Arena  
 Location: Toronto, ON  
 
 ---
 **New Orleans Pelicans** vs **Portland Trail Blazers**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-11-29T23:00Z  
 Venue: Moda Center  
 Location: Portland, OR  
@@ -214,21 +214,21 @@ Location: Sacramento, CA
 
 ## 🏈 NFL
 **New Orleans Saints** vs **Cincinnati Bengals**  
-Status: In Progress  
+Status: Final  
 Time: 2026-11-29T18:00Z  
 Venue: Paycor Stadium  
 Location: Cincinnati, OH  
 
 ---
 **New York Giants** vs **Indianapolis Colts**  
-Status: In Progress  
+Status: Final  
 Time: 2026-11-29T18:00Z  
 Venue: Lucas Oil Stadium  
 Location: Indianapolis, IN  
 
 ---
 **New York Jets** vs **Miami Dolphins**  
-Status: In Progress  
+Status: Final  
 Time: 2026-11-29T18:00Z  
 Venue: Hard Rock Stadium  
 Location: Miami Gardens, FL  
@@ -242,35 +242,35 @@ Location: Minneapolis, MN
 
 ---
 **Tennessee Titans** vs **Jacksonville Jaguars**  
-Status: In Progress  
+Status: Final  
 Time: 2026-11-29T18:00Z  
 Venue: EverBank Stadium  
 Location: Jacksonville, FL  
 
 ---
 **Baltimore Ravens** vs **Houston Texans**  
-Status: In Progress  
+Status: Final  
 Time: 2026-11-29T18:00Z  
 Venue: Reliant Stadium  
 Location: Houston, TX  
 
 ---
 **New England Patriots** vs **Los Angeles Chargers**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-11-29T21:05Z  
 Venue: SoFi Stadium  
 Location: Inglewood, CA  
 
 ---
 **Washington Commanders** vs **Arizona Cardinals**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-11-29T21:25Z  
 Venue: State Farm Stadium  
 Location: Glendale, AZ  
 
 ---
 **Seattle Seahawks** vs **San Francisco 49ers**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-11-29T21:25Z  
 Venue: Levi's Stadium  
 Location: Santa Clara, CA  
@@ -332,8 +332,8 @@ Location: Tampa, FL
 
 | Item | Value |
 |---|---|
-| Last update | November 29, 2026 at 09:03 PM |
-| Daily location | Miami |
+| Last update | November 30, 2026 at 01:03 AM |
+| Daily location | Atlanta |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

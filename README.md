@@ -16,11 +16,11 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 58.4 °F |
-| Feels Like | 52.4 °F |
-| Humidity | 94% |
-| Wind | 19.2 mph |
-| Precipitation | 0.02 in |
+| Temperature | 48.2 °F |
+| Feels Like | 41.2 °F |
+| Humidity | 85% |
+| Wind | 12.8 mph |
+| Precipitation | 0.0 in |
 
 ---
 
@@ -170,42 +170,42 @@ Location: Salt Lake City, UT
 
 ---
 **Orlando Magic** vs **Detroit Pistons**  
-Status: In Progress  
+Status: Final  
 Time: 2026-11-29T23:00Z  
 Venue: Little Caesars Arena  
 Location: Detroit, MI  
 
 ---
 **Atlanta Hawks** vs **New York Knicks**  
-Status: In Progress  
+Status: Final  
 Time: 2026-11-29T23:00Z  
 Venue: Madison Square Garden  
 Location: New York, NY  
 
 ---
 **Denver Nuggets** vs **Toronto Raptors**  
-Status: In Progress  
+Status: Final  
 Time: 2026-11-29T23:00Z  
 Venue: Scotiabank Arena  
 Location: Toronto, ON  
 
 ---
 **New Orleans Pelicans** vs **Portland Trail Blazers**  
-Status: In Progress  
+Status: Final  
 Time: 2026-11-29T23:00Z  
 Venue: Moda Center  
 Location: Portland, OR  
 
 ---
 **LA Clippers** vs **Golden State Warriors**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-11-30T01:30Z  
 Venue: Chase Center  
 Location: San Francisco, CA  
 
 ---
 **Minnesota Timberwolves** vs **Sacramento Kings**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-11-30T02:00Z  
 Venue: Golden 1 Center  
 Location: Sacramento, CA  
@@ -213,6 +213,48 @@ Location: Sacramento, CA
 ---
 
 ## 🏈 NFL
+**Carolina Panthers** vs **Tampa Bay Buccaneers**  
+Status: Scheduled  
+Time: 2026-12-01T01:15Z  
+Venue: Raymond James Stadium  
+Location: Tampa, FL  
+
+---
+**Green Bay Packers** vs **Los Angeles Rams**  
+Status: Final  
+Time: 2026-11-26T01:00Z  
+Venue: SoFi Stadium  
+Location: Inglewood, CA  
+
+---
+**Chicago Bears** vs **Detroit Lions**  
+Status: Final  
+Time: 2026-11-26T18:00Z  
+Venue: Ford Field  
+Location: Detroit, MI  
+
+---
+**Philadelphia Eagles** vs **Dallas Cowboys**  
+Status: Final  
+Time: 2026-11-26T21:30Z  
+Venue: AT&T Stadium  
+Location: Arlington, TX  
+
+---
+**Kansas City Chiefs** vs **Buffalo Bills**  
+Status: Final  
+Time: 2026-11-27T01:20Z  
+Venue: Highmark Stadium  
+Location: Orchard Park, NY  
+
+---
+**Denver Broncos** vs **Pittsburgh Steelers**  
+Status: Final  
+Time: 2026-11-27T20:00Z  
+Venue: Acrisure Stadium  
+Location: Pittsburgh, PA  
+
+---
 **New Orleans Saints** vs **Cincinnati Bengals**  
 Status: Final  
 Time: 2026-11-29T18:00Z  
@@ -277,52 +319,10 @@ Location: Santa Clara, CA
 
 ---
 **Las Vegas Raiders** vs **Cleveland Browns**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-11-30T01:20Z  
 Venue: Huntington Bank Field  
 Location: Cleveland, OH  
-
----
-**Green Bay Packers** vs **Los Angeles Rams**  
-Status: Final  
-Time: 2026-11-26T01:00Z  
-Venue: SoFi Stadium  
-Location: Inglewood, CA  
-
----
-**Chicago Bears** vs **Detroit Lions**  
-Status: Final  
-Time: 2026-11-26T18:00Z  
-Venue: Ford Field  
-Location: Detroit, MI  
-
----
-**Philadelphia Eagles** vs **Dallas Cowboys**  
-Status: Final  
-Time: 2026-11-26T21:30Z  
-Venue: AT&T Stadium  
-Location: Arlington, TX  
-
----
-**Kansas City Chiefs** vs **Buffalo Bills**  
-Status: Final  
-Time: 2026-11-27T01:20Z  
-Venue: Highmark Stadium  
-Location: Orchard Park, NY  
-
----
-**Denver Broncos** vs **Pittsburgh Steelers**  
-Status: Final  
-Time: 2026-11-27T20:00Z  
-Venue: Acrisure Stadium  
-Location: Pittsburgh, PA  
-
----
-**Carolina Panthers** vs **Tampa Bay Buccaneers**  
-Status: Scheduled  
-Time: 2026-12-01T01:15Z  
-Venue: Raymond James Stadium  
-Location: Tampa, FL  
 
 ---
 
@@ -332,7 +332,7 @@ Location: Tampa, FL
 
 | Item | Value |
 |---|---|
-| Last update | November 30, 2026 at 01:03 AM |
+| Last update | November 30, 2026 at 09:11 AM |
 | Daily location | Atlanta |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

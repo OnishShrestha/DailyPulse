@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Atlanta, Georgia
+### San Francisco, California
 
 🇺🇸 USA
 
@@ -16,11 +16,11 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 48.2 °F |
-| Feels Like | 41.2 °F |
-| Humidity | 85% |
-| Wind | 12.8 mph |
-| Precipitation | 0.0 in |
+| Temperature | 56.0 °F |
+| Feels Like | 56.5 °F |
+| Humidity | 95% |
+| Wind | 2.1 mph |
+| Precipitation | 0.012 in |
 
 ---
 
@@ -34,53 +34,18 @@ Venue: Goodyear Ballpark
 Location: Goodyear, Arizona  
 
 ---
-**Colorado Rockies** vs **Arizona Diamondbacks**  
-Status: Scheduled  
-Time: 2027-02-19T05:00Z  
-Venue: Salt River Fields at Talking Stick  
-Location: Scottsdale, Arizona  
-
----
-**Washington Nationals** vs **Houston Astros**  
-Status: Scheduled  
-Time: 2027-02-19T05:00Z  
-Venue: CACTI Park of the Palm Beaches  
-Location: Palm Beach, Florida  
-
----
-**Arizona Diamondbacks** vs **San Francisco Giants**  
-Status: Scheduled  
-Time: 2027-02-19T05:00Z  
-Venue: Scottsdale Stadium  
-Location: Scottsdale, Arizona  
-
----
 **Toronto Blue Jays** vs **Pittsburgh Pirates**  
 Status: Scheduled  
-Time: 2027-02-19T05:00Z  
+Time: 2027-02-19T18:05Z  
 Venue: LECOM Park  
 Location: Bradenton, Florida  
 
 ---
 **Philadelphia Phillies** vs **Detroit Tigers**  
 Status: Scheduled  
-Time: 2027-02-19T05:00Z  
+Time: 2027-02-19T18:05Z  
 Venue: Publix Field at Joker Marchant Stadium  
 Location: Lakeland, Florida  
-
----
-**St. Louis Cardinals** vs **Miami Marlins**  
-Status: Scheduled  
-Time: 2027-02-19T05:00Z  
-Venue: Roger Dean Chevrolet Stadium  
-Location: Jupiter, Florida  
-
----
-**Los Angeles Angels** vs **Milwaukee Brewers**  
-Status: Scheduled  
-Time: 2027-02-19T05:00Z  
-Venue: American Family Fields of Phoenix  
-Location: Phoenix, Arizona  
 
 ---
 **Atlanta Braves** vs **Baltimore Orioles**  
@@ -104,6 +69,13 @@ Venue: Clover Park
 Location: Port St. Lucie, Florida  
 
 ---
+**St. Louis Cardinals** vs **Miami Marlins**  
+Status: Scheduled  
+Time: 2027-02-19T18:10Z  
+Venue: Roger Dean Chevrolet Stadium  
+Location: Jupiter, Florida  
+
+---
 **Texas Rangers** vs **Kansas City Royals**  
 Status: Scheduled  
 Time: 2027-02-19T19:35Z  
@@ -118,6 +90,13 @@ Venue: Hohokam Stadium
 Location: Mesa, Arizona  
 
 ---
+**Arizona Diamondbacks** vs **San Francisco Giants**  
+Status: Scheduled  
+Time: 2027-02-19T20:05Z  
+Venue: Scottsdale Stadium  
+Location: Scottsdale, Arizona  
+
+---
 **Chicago White Sox** vs **Los Angeles Dodgers**  
 Status: Scheduled  
 Time: 2027-02-19T20:05Z  
@@ -125,11 +104,32 @@ Venue: Camelback Ranch - Glendale
 Location: Phoenix, Arizona  
 
 ---
+**Colorado Rockies** vs **Arizona Diamondbacks**  
+Status: Scheduled  
+Time: 2027-02-19T20:10Z  
+Venue: Salt River Fields at Talking Stick  
+Location: Scottsdale, Arizona  
+
+---
 **San Diego Padres** vs **Seattle Mariners**  
 Status: Scheduled  
 Time: 2027-02-19T20:10Z  
 Venue: Peoria Stadium  
 Location: Peoria, Arizona  
+
+---
+**Los Angeles Angels** vs **Milwaukee Brewers**  
+Status: Scheduled  
+Time: 2027-02-19T20:10Z  
+Venue: American Family Fields of Phoenix  
+Location: Phoenix, Arizona  
+
+---
+**Washington Nationals** vs **Houston Astros**  
+Status: Scheduled  
+Time: 2027-02-19T23:05Z  
+Venue: CACTI Park of the Palm Beaches  
+Location: Palm Beach, Florida  
 
 ---
 **Tampa Bay Rays** vs **Minnesota Twins**  
@@ -141,72 +141,51 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**Miami Heat** vs **Cleveland Cavaliers**  
+**Washington Wizards** vs **Charlotte Hornets**  
 Status: Final  
-Time: 2026-11-29T20:30Z  
-Venue: Rocket Arena  
-Location: Cleveland, OH  
+Time: 2026-12-01T00:00Z  
+Venue: Spectrum Center  
+Location: Charlotte, NC  
 
 ---
-**Los Angeles Lakers** vs **Memphis Grizzlies**  
+**Denver Nuggets** vs **Detroit Pistons**  
 Status: Final  
-Time: 2026-11-29T21:00Z  
-Venue: FedExForum  
-Location: Memphis, TN  
-
----
-**Boston Celtics** vs **San Antonio Spurs**  
-Status: Final  
-Time: 2026-11-29T21:00Z  
-Venue: Frost Bank Center  
-Location: San Antonio, TX  
-
----
-**Phoenix Suns** vs **Utah Jazz**  
-Status: Final  
-Time: 2026-11-29T22:00Z  
-Venue: Delta Center  
-Location: Salt Lake City, UT  
-
----
-**Orlando Magic** vs **Detroit Pistons**  
-Status: Final  
-Time: 2026-11-29T23:00Z  
+Time: 2026-12-01T00:00Z  
 Venue: Little Caesars Arena  
 Location: Detroit, MI  
 
 ---
-**Atlanta Hawks** vs **New York Knicks**  
+**Oklahoma City Thunder** vs **Brooklyn Nets**  
 Status: Final  
-Time: 2026-11-29T23:00Z  
-Venue: Madison Square Garden  
-Location: New York, NY  
+Time: 2026-12-01T00:30Z  
+Venue: Barclays Center  
+Location: Brooklyn, NY  
 
 ---
-**Denver Nuggets** vs **Toronto Raptors**  
+**Los Angeles Lakers** vs **Houston Rockets**  
 Status: Final  
-Time: 2026-11-29T23:00Z  
-Venue: Scotiabank Arena  
-Location: Toronto, ON  
+Time: 2026-12-01T00:30Z  
+Venue: Toyota Center (Houston)  
+Location: Houston, TX  
 
 ---
-**New Orleans Pelicans** vs **Portland Trail Blazers**  
-Status: Final  
-Time: 2026-11-29T23:00Z  
-Venue: Moda Center  
-Location: Portland, OR  
+**Boston Celtics** vs **Dallas Mavericks**  
+Status: In Progress  
+Time: 2026-12-01T01:00Z  
+Venue: American Airlines Center  
+Location: Dallas, TX  
 
 ---
-**LA Clippers** vs **Golden State Warriors**  
+**San Antonio Spurs** vs **Milwaukee Bucks**  
 Status: Final  
-Time: 2026-11-30T01:30Z  
-Venue: Chase Center  
-Location: San Francisco, CA  
+Time: 2026-12-01T01:00Z  
+Venue: Fiserv Forum  
+Location: Milwaukee, WI  
 
 ---
-**Minnesota Timberwolves** vs **Sacramento Kings**  
-Status: Final  
-Time: 2026-11-30T02:00Z  
+**New Orleans Pelicans** vs **Sacramento Kings**  
+Status: In Progress  
+Time: 2026-12-01T03:00Z  
 Venue: Golden 1 Center  
 Location: Sacramento, CA  
 
@@ -214,7 +193,7 @@ Location: Sacramento, CA
 
 ## 🏈 NFL
 **Carolina Panthers** vs **Tampa Bay Buccaneers**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-01T01:15Z  
 Venue: Raymond James Stadium  
 Location: Tampa, FL  
@@ -332,8 +311,8 @@ Location: Cleveland, OH
 
 | Item | Value |
 |---|---|
-| Last update | November 30, 2026 at 09:11 AM |
-| Daily location | Atlanta |
+| Last update | December 01, 2026 at 03:24 AM |
+| Daily location | San Francisco |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

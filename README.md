@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 32.8 °F |
-| Feels Like | 26.6 °F |
-| Humidity | 91% |
-| Wind | 5.2 mph |
+| Temperature | 37.1 °F |
+| Feels Like | 30.3 °F |
+| Humidity | 88% |
+| Wind | 7.5 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -304,7 +304,7 @@ Location: Seattle, WA
 
 | Item | Value |
 |---|---|
-| Last update | December 02, 2026 at 11:29 AM |
+| Last update | December 02, 2026 at 03:24 PM |
 | Daily location | Minneapolis |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Minneapolis, Minnesota
+### Atlanta, Georgia
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 37.1 °F |
-| Feels Like | 30.3 °F |
-| Humidity | 88% |
-| Wind | 7.5 mph |
+| Temperature | 52.7 °F |
+| Feels Like | 49.0 °F |
+| Humidity | 82% |
+| Wind | 7.1 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,60 +141,81 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**Indiana Pacers** vs **Cleveland Cavaliers**  
+**Memphis Grizzlies** vs **Detroit Pistons**  
 Status: Final  
-Time: 2026-12-02T00:00Z  
-Venue: Rocket Arena  
-Location: Cleveland, OH  
+Time: 2026-12-03T00:00Z  
+Venue: Little Caesars Arena  
+Location: Detroit, MI  
 
 ---
-**Memphis Grizzlies** vs **Philadelphia 76ers**  
+**Denver Nuggets** vs **Philadelphia 76ers**  
 Status: Final  
-Time: 2026-12-02T00:00Z  
+Time: 2026-12-03T00:00Z  
 Venue: Xfinity Mobile Arena  
 Location: Philadelphia, PA  
 
 ---
-**Atlanta Hawks** vs **Miami Heat**  
+**Charlotte Hornets** vs **Boston Celtics**  
 Status: Final  
-Time: 2026-12-02T00:30Z  
-Venue: Kaseya Center  
-Location: Miami, FL  
+Time: 2026-12-03T00:30Z  
+Venue: TD Garden  
+Location: Boston, MA  
 
 ---
-**New York Knicks** vs **Chicago Bulls**  
+**Orlando Magic** vs **Dallas Mavericks**  
 Status: Final  
-Time: 2026-12-02T01:00Z  
-Venue: United Center  
-Location: Chicago, IL  
+Time: 2026-12-03T01:00Z  
+Venue: American Airlines Center  
+Location: Dallas, TX  
 
 ---
-**Toronto Raptors** vs **Houston Rockets**  
+**New York Knicks** vs **Milwaukee Bucks**  
 Status: Final  
-Time: 2026-12-02T01:30Z  
-Venue: Toyota Center (Houston)  
-Location: Houston, TX  
+Time: 2026-12-03T01:00Z  
+Venue: Fiserv Forum  
+Location: Milwaukee, WI  
 
 ---
-**LA Clippers** vs **Phoenix Suns**  
+**Los Angeles Lakers** vs **New Orleans Pelicans**  
 Status: Final  
-Time: 2026-12-02T02:00Z  
+Time: 2026-12-03T01:00Z  
+Venue: Smoothie King Center  
+Location: New Orleans, LA  
+
+---
+**Brooklyn Nets** vs **Oklahoma City Thunder**  
+Status: Final  
+Time: 2026-12-03T01:00Z  
+Venue: Paycom Center  
+Location: Oklahoma City, OK  
+
+---
+**Indiana Pacers** vs **Atlanta Hawks**  
+Status: Final  
+Time: 2026-12-03T01:00Z  
+Venue: State Farm Arena  
+Location: Atlanta, GA  
+
+---
+**Toronto Raptors** vs **San Antonio Spurs**  
+Status: Final  
+Time: 2026-12-03T01:00Z  
+Venue: Frost Bank Center  
+Location: San Antonio, TX  
+
+---
+**Sacramento Kings** vs **Phoenix Suns**  
+Status: Final  
+Time: 2026-12-03T02:00Z  
 Venue: Mortgage Matchup Center  
 Location: Phoenix, AZ  
 
 ---
-**Utah Jazz** vs **Golden State Warriors**  
+**Minnesota Timberwolves** vs **LA Clippers**  
 Status: Final  
-Time: 2026-12-02T03:00Z  
-Venue: Chase Center  
-Location: San Francisco, CA  
-
----
-**Minnesota Timberwolves** vs **Portland Trail Blazers**  
-Status: Final  
-Time: 2026-12-02T04:00Z  
-Venue: Moda Center  
-Location: Portland, OR  
+Time: 2026-12-03T03:30Z  
+Venue: Intuit Dome  
+Location: Inglewood, CA  
 
 ---
 
@@ -304,8 +325,8 @@ Location: Seattle, WA
 
 | Item | Value |
 |---|---|
-| Last update | December 02, 2026 at 03:24 PM |
-| Daily location | Minneapolis |
+| Last update | December 03, 2026 at 03:26 PM |
+| Daily location | Atlanta |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

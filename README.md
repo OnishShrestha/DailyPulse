@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Atlanta, Georgia
+### San Francisco, California
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 62.1 °F |
-| Feels Like | 60.4 °F |
-| Humidity | 73% |
-| Wind | 6.3 mph |
+| Temperature | 51.6 °F |
+| Feels Like | 46.6 °F |
+| Humidity | 76% |
+| Wind | 8.5 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,14 +142,14 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **Washington Wizards** vs **Miami Heat**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-04T00:30Z  
 Venue: Kaseya Center  
 Location: Miami, FL  
 
 ---
 **Cleveland Cavaliers** vs **Chicago Bulls**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-04T01:00Z  
 Venue: United Center  
 Location: Chicago, IL  
@@ -165,7 +165,7 @@ Location: Portland, OR
 
 ## 🏈 NFL
 **Kansas City Chiefs** vs **Los Angeles Rams**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-04T01:15Z  
 Venue: SoFi Stadium  
 Location: Inglewood, CA  
@@ -269,8 +269,8 @@ Location: Seattle, WA
 
 | Item | Value |
 |---|---|
-| Last update | December 03, 2026 at 08:03 PM |
-| Daily location | Atlanta |
+| Last update | December 04, 2026 at 01:33 AM |
+| Daily location | San Francisco |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

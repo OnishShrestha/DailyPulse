@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 51.6 °F |
-| Feels Like | 46.6 °F |
-| Humidity | 76% |
-| Wind | 8.5 mph |
+| Temperature | 55.5 °F |
+| Feels Like | 51.3 °F |
+| Humidity | 82% |
+| Wind | 10.1 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,31 +141,24 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**Washington Wizards** vs **Miami Heat**  
-Status: In Progress  
-Time: 2026-12-04T00:30Z  
-Venue: Kaseya Center  
-Location: Miami, FL  
-
----
-**Cleveland Cavaliers** vs **Chicago Bulls**  
-Status: In Progress  
-Time: 2026-12-04T01:00Z  
-Venue: United Center  
-Location: Chicago, IL  
-
----
-**Utah Jazz** vs **Portland Trail Blazers**  
+**Philadelphia 76ers** vs **Atlanta Hawks**  
 Status: Scheduled  
-Time: 2026-12-04T03:00Z  
-Venue: Moda Center  
-Location: Portland, OR  
+Time: 2026-12-05T00:00Z  
+Venue: State Farm Arena  
+Location: Atlanta, GA  
+
+---
+**San Antonio Spurs** vs **Dallas Mavericks**  
+Status: Scheduled  
+Time: 2026-12-05T02:30Z  
+Venue: American Airlines Center  
+Location: Dallas, TX  
 
 ---
 
 ## 🏈 NFL
 **Kansas City Chiefs** vs **Los Angeles Rams**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-04T01:15Z  
 Venue: SoFi Stadium  
 Location: Inglewood, CA  
@@ -269,7 +262,7 @@ Location: Seattle, WA
 
 | Item | Value |
 |---|---|
-| Last update | December 04, 2026 at 01:33 AM |
+| Last update | December 04, 2026 at 09:17 PM |
 | Daily location | San Francisco |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

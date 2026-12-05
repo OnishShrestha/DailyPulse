@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 66.5 °F |
-| Feels Like | 70.5 °F |
-| Humidity | 96% |
-| Wind | 3.8 mph |
+| Temperature | 73.7 °F |
+| Feels Like | 77.5 °F |
+| Humidity | 73% |
+| Wind | 3.4 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,18 +141,18 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**Philadelphia 76ers** vs **Atlanta Hawks**  
-Status: Final  
-Time: 2026-12-05T00:00Z  
-Venue: State Farm Arena  
-Location: Atlanta, GA  
+**Boston Celtics** vs **Detroit Pistons**  
+Status: Scheduled  
+Time: 2026-12-06T00:30Z  
+Venue: Little Caesars Arena  
+Location: Detroit, MI  
 
 ---
-**San Antonio Spurs** vs **Dallas Mavericks**  
-Status: Final  
-Time: 2026-12-05T02:30Z  
-Venue: American Airlines Center  
-Location: Dallas, TX  
+**Memphis Grizzlies** vs **Portland Trail Blazers**  
+Status: Scheduled  
+Time: 2026-12-06T03:00Z  
+Venue: Moda Center  
+Location: Portland, OR  
 
 ---
 
@@ -262,7 +262,7 @@ Location: Seattle, WA
 
 | Item | Value |
 |---|---|
-| Last update | December 05, 2026 at 08:35 AM |
+| Last update | December 05, 2026 at 09:02 PM |
 | Daily location | Atlanta |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

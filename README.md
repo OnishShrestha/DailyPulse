@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### San Francisco, California
+### Atlanta, Georgia
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 55.5 °F |
-| Feels Like | 51.3 °F |
-| Humidity | 82% |
-| Wind | 10.1 mph |
+| Temperature | 64.1 °F |
+| Feels Like | 65.8 °F |
+| Humidity | 99% |
+| Wind | 7.9 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,7 +142,7 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **Philadelphia 76ers** vs **Atlanta Hawks**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-05T00:00Z  
 Venue: State Farm Arena  
 Location: Atlanta, GA  
@@ -262,8 +262,8 @@ Location: Seattle, WA
 
 | Item | Value |
 |---|---|
-| Last update | December 04, 2026 at 09:17 PM |
-| Daily location | San Francisco |
+| Last update | December 05, 2026 at 01:31 AM |
+| Daily location | Atlanta |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

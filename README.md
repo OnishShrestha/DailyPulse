@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 54.9 °F |
-| Feels Like | 48.5 °F |
-| Humidity | 40% |
-| Wind | 5.5 mph |
+| Temperature | 46.7 °F |
+| Feels Like | 36.6 °F |
+| Humidity | 46% |
+| Wind | 13.0 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,14 +142,14 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **Boston Celtics** vs **Detroit Pistons**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-06T00:30Z  
 Venue: Little Caesars Arena  
 Location: Detroit, MI  
 
 ---
 **Memphis Grizzlies** vs **Portland Trail Blazers**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-06T03:00Z  
 Venue: Moda Center  
 Location: Portland, OR  
@@ -157,13 +157,6 @@ Location: Portland, OR
 ---
 
 ## 🏈 NFL
-**Kansas City Chiefs** vs **Los Angeles Rams**  
-Status: Final  
-Time: 2026-12-04T01:15Z  
-Venue: SoFi Stadium  
-Location: Inglewood, CA  
-
----
 **Detroit Lions** vs **Atlanta Falcons**  
 Status: Scheduled  
 Time: 2026-12-06T18:00Z  
@@ -248,6 +241,13 @@ Venue: Acrisure Stadium
 Location: Pittsburgh, PA  
 
 ---
+**Kansas City Chiefs** vs **Los Angeles Rams**  
+Status: Final  
+Time: 2026-12-04T01:15Z  
+Venue: SoFi Stadium  
+Location: Inglewood, CA  
+
+---
 **Dallas Cowboys** vs **Seattle Seahawks**  
 Status: Scheduled  
 Time: 2026-12-08T01:15Z  
@@ -262,7 +262,7 @@ Location: Seattle, WA
 
 | Item | Value |
 |---|---|
-| Last update | December 06, 2026 at 12:45 AM |
+| Last update | December 06, 2026 at 08:20 AM |
 | Daily location | Las Vegas |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

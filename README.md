@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Atlanta, Georgia
+### Las Vegas, Nevada
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 73.7 °F |
-| Feels Like | 77.5 °F |
-| Humidity | 73% |
-| Wind | 3.4 mph |
+| Temperature | 54.9 °F |
+| Feels Like | 48.5 °F |
+| Humidity | 40% |
+| Wind | 5.5 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,7 +142,7 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **Boston Celtics** vs **Detroit Pistons**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-06T00:30Z  
 Venue: Little Caesars Arena  
 Location: Detroit, MI  
@@ -262,8 +262,8 @@ Location: Seattle, WA
 
 | Item | Value |
 |---|---|
-| Last update | December 05, 2026 at 09:02 PM |
-| Daily location | Atlanta |
+| Last update | December 06, 2026 at 12:45 AM |
+| Daily location | Las Vegas |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

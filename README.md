@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 51.3 °F |
-| Feels Like | 48.8 °F |
-| Humidity | 90% |
-| Wind | 5.0 mph |
+| Temperature | 60.5 °F |
+| Feels Like | 60.5 °F |
+| Humidity | 94% |
+| Wind | 6.9 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -156,35 +156,35 @@ Location: Salt Lake City, UT
 
 ---
 **Orlando Magic** vs **Cleveland Cavaliers**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-06T23:00Z  
 Venue: Rocket Arena  
 Location: Cleveland, OH  
 
 ---
 **Washington Wizards** vs **New York Knicks**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-06T23:00Z  
 Venue: Madison Square Garden  
 Location: New York, NY  
 
 ---
 **LA Clippers** vs **Minnesota Timberwolves**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-07T00:00Z  
 Venue: Target Center  
 Location: Minneapolis, MN  
 
 ---
 **Los Angeles Lakers** vs **Oklahoma City Thunder**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-07T00:00Z  
 Venue: Paycom Center  
 Location: Oklahoma City, OK  
 
 ---
 **Sacramento Kings** vs **Denver Nuggets**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-07T02:00Z  
 Venue: Ball Arena  
 Location: Denver, CO  
@@ -192,6 +192,20 @@ Location: Denver, CO
 ---
 
 ## 🏈 NFL
+**Dallas Cowboys** vs **Seattle Seahawks**  
+Status: Scheduled  
+Time: 2026-12-08T01:15Z  
+Venue: Lumen Field  
+Location: Seattle, WA  
+
+---
+**Kansas City Chiefs** vs **Los Angeles Rams**  
+Status: Final  
+Time: 2026-12-04T01:15Z  
+Venue: SoFi Stadium  
+Location: Inglewood, CA  
+
+---
 **Detroit Lions** vs **Atlanta Falcons**  
 Status: Final  
 Time: 2026-12-06T18:00Z  
@@ -270,24 +284,10 @@ Location: Foxborough, MA
 
 ---
 **Houston Texans** vs **Pittsburgh Steelers**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-07T01:20Z  
 Venue: Acrisure Stadium  
 Location: Pittsburgh, PA  
-
----
-**Kansas City Chiefs** vs **Los Angeles Rams**  
-Status: Final  
-Time: 2026-12-04T01:15Z  
-Venue: SoFi Stadium  
-Location: Inglewood, CA  
-
----
-**Dallas Cowboys** vs **Seattle Seahawks**  
-Status: Scheduled  
-Time: 2026-12-08T01:15Z  
-Venue: Lumen Field  
-Location: Seattle, WA  
 
 ---
 
@@ -297,7 +297,7 @@ Location: Seattle, WA
 
 | Item | Value |
 |---|---|
-| Last update | December 07, 2026 at 12:54 AM |
+| Last update | December 07, 2026 at 09:09 AM |
 | Daily location | Philadelphia |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

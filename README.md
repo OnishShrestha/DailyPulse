@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 47.2 °F |
-| Feels Like | 41.2 °F |
-| Humidity | 81% |
-| Wind | 9.3 mph |
+| Temperature | 44.1 °F |
+| Feels Like | 39.2 °F |
+| Humidity | 84% |
+| Wind | 5.6 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -149,21 +149,21 @@ Location: Indianapolis, IN
 
 ---
 **Charlotte Hornets** vs **Toronto Raptors**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-08T00:30Z  
 Venue: Scotiabank Arena  
 Location: Toronto, ON  
 
 ---
 **Brooklyn Nets** vs **Chicago Bulls**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-08T01:00Z  
 Venue: United Center  
 Location: Chicago, IL  
 
 ---
 **Golden State Warriors** vs **New Orleans Pelicans**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-08T01:00Z  
 Venue: Smoothie King Center  
 Location: New Orleans, LA  
@@ -171,13 +171,6 @@ Location: New Orleans, LA
 ---
 
 ## 🏈 NFL
-**Dallas Cowboys** vs **Seattle Seahawks**  
-Status: In Progress  
-Time: 2026-12-08T01:15Z  
-Venue: Lumen Field  
-Location: Seattle, WA  
-
----
 **Kansas City Chiefs** vs **Los Angeles Rams**  
 Status: Final  
 Time: 2026-12-04T01:15Z  
@@ -269,6 +262,13 @@ Venue: Acrisure Stadium
 Location: Pittsburgh, PA  
 
 ---
+**Dallas Cowboys** vs **Seattle Seahawks**  
+Status: Final  
+Time: 2026-12-08T01:15Z  
+Venue: Lumen Field  
+Location: Seattle, WA  
+
+---
 
 ---
 
@@ -276,7 +276,7 @@ Location: Pittsburgh, PA
 
 | Item | Value |
 |---|---|
-| Last update | December 08, 2026 at 02:43 AM |
+| Last update | December 08, 2026 at 06:20 AM |
 | Daily location | Atlanta |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

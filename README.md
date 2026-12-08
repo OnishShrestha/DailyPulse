@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 44.1 °F |
-| Feels Like | 39.2 °F |
-| Humidity | 84% |
-| Wind | 5.6 mph |
+| Temperature | 40.5 °F |
+| Feels Like | 35.7 °F |
+| Humidity | 87% |
+| Wind | 4.1 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -276,7 +276,7 @@ Location: Seattle, WA
 
 | Item | Value |
 |---|---|
-| Last update | December 08, 2026 at 06:20 AM |
+| Last update | December 08, 2026 at 11:25 AM |
 | Daily location | Atlanta |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

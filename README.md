@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 40.5 °F |
-| Feels Like | 35.7 °F |
-| Humidity | 87% |
-| Wind | 4.1 mph |
+| Temperature | 54.8 °F |
+| Feels Like | 48.0 °F |
+| Humidity | 34% |
+| Wind | 5.2 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,32 +141,18 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**Miami Heat** vs **Indiana Pacers**  
-Status: Final  
-Time: 2026-12-08T00:00Z  
-Venue: Gainbridge Fieldhouse  
-Location: Indianapolis, IN  
+**Boston Celtics** vs **Atlanta Hawks**  
+Status: Scheduled  
+Time: 2026-12-09T00:00Z  
+Venue: State Farm Arena  
+Location: Atlanta, GA  
 
 ---
-**Charlotte Hornets** vs **Toronto Raptors**  
-Status: Final  
-Time: 2026-12-08T00:30Z  
-Venue: Scotiabank Arena  
-Location: Toronto, ON  
-
----
-**Brooklyn Nets** vs **Chicago Bulls**  
-Status: Final  
-Time: 2026-12-08T01:00Z  
-Venue: United Center  
-Location: Chicago, IL  
-
----
-**Golden State Warriors** vs **New Orleans Pelicans**  
-Status: Final  
-Time: 2026-12-08T01:00Z  
-Venue: Smoothie King Center  
-Location: New Orleans, LA  
+**San Antonio Spurs** vs **Memphis Grizzlies**  
+Status: Scheduled  
+Time: 2026-12-09T02:30Z  
+Venue: FedExForum  
+Location: Memphis, TN  
 
 ---
 
@@ -276,7 +262,7 @@ Location: Seattle, WA
 
 | Item | Value |
 |---|---|
-| Last update | December 08, 2026 at 11:25 AM |
+| Last update | December 08, 2026 at 11:51 PM |
 | Daily location | Atlanta |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Philadelphia, Pennsylvania
+### Atlanta, Georgia
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 60.5 °F |
-| Feels Like | 60.5 °F |
-| Humidity | 94% |
-| Wind | 6.9 mph |
+| Temperature | 47.2 °F |
+| Feels Like | 41.2 °F |
+| Humidity | 81% |
+| Wind | 9.3 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,59 +141,38 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**Phoenix Suns** vs **Houston Rockets**  
+**Miami Heat** vs **Indiana Pacers**  
 Status: Final  
-Time: 2026-12-06T20:30Z  
-Venue: Toyota Center (Houston)  
-Location: Houston, TX  
+Time: 2026-12-08T00:00Z  
+Venue: Gainbridge Fieldhouse  
+Location: Indianapolis, IN  
 
 ---
-**Milwaukee Bucks** vs **Utah Jazz**  
-Status: Final  
-Time: 2026-12-06T22:00Z  
-Venue: Delta Center  
-Location: Salt Lake City, UT  
+**Charlotte Hornets** vs **Toronto Raptors**  
+Status: In Progress  
+Time: 2026-12-08T00:30Z  
+Venue: Scotiabank Arena  
+Location: Toronto, ON  
 
 ---
-**Orlando Magic** vs **Cleveland Cavaliers**  
-Status: Final  
-Time: 2026-12-06T23:00Z  
-Venue: Rocket Arena  
-Location: Cleveland, OH  
+**Brooklyn Nets** vs **Chicago Bulls**  
+Status: In Progress  
+Time: 2026-12-08T01:00Z  
+Venue: United Center  
+Location: Chicago, IL  
 
 ---
-**Washington Wizards** vs **New York Knicks**  
-Status: Final  
-Time: 2026-12-06T23:00Z  
-Venue: Madison Square Garden  
-Location: New York, NY  
-
----
-**LA Clippers** vs **Minnesota Timberwolves**  
-Status: Final  
-Time: 2026-12-07T00:00Z  
-Venue: Target Center  
-Location: Minneapolis, MN  
-
----
-**Los Angeles Lakers** vs **Oklahoma City Thunder**  
-Status: Final  
-Time: 2026-12-07T00:00Z  
-Venue: Paycom Center  
-Location: Oklahoma City, OK  
-
----
-**Sacramento Kings** vs **Denver Nuggets**  
-Status: Final  
-Time: 2026-12-07T02:00Z  
-Venue: Ball Arena  
-Location: Denver, CO  
+**Golden State Warriors** vs **New Orleans Pelicans**  
+Status: In Progress  
+Time: 2026-12-08T01:00Z  
+Venue: Smoothie King Center  
+Location: New Orleans, LA  
 
 ---
 
 ## 🏈 NFL
 **Dallas Cowboys** vs **Seattle Seahawks**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-08T01:15Z  
 Venue: Lumen Field  
 Location: Seattle, WA  
@@ -297,8 +276,8 @@ Location: Pittsburgh, PA
 
 | Item | Value |
 |---|---|
-| Last update | December 07, 2026 at 09:09 AM |
-| Daily location | Philadelphia |
+| Last update | December 08, 2026 at 02:43 AM |
+| Daily location | Atlanta |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

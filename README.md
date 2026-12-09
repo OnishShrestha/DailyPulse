@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Atlanta, Georgia
+### New York, New York
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 54.8 °F |
-| Feels Like | 48.0 °F |
-| Humidity | 34% |
-| Wind | 5.2 mph |
+| Temperature | 38.9 °F |
+| Feels Like | 31.0 °F |
+| Humidity | 64% |
+| Wind | 8.2 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,14 +142,14 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **Boston Celtics** vs **Atlanta Hawks**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-09T00:00Z  
 Venue: State Farm Arena  
 Location: Atlanta, GA  
 
 ---
 **San Antonio Spurs** vs **Memphis Grizzlies**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-09T02:30Z  
 Venue: FedExForum  
 Location: Memphis, TN  
@@ -262,8 +262,8 @@ Location: Seattle, WA
 
 | Item | Value |
 |---|---|
-| Last update | December 08, 2026 at 11:51 PM |
-| Daily location | Atlanta |
+| Last update | December 09, 2026 at 03:59 AM |
+| Daily location | New York |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

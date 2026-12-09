@@ -862,5 +862,13 @@
         "latitude": 33.749,
         "longitude": -84.388,
         "timezone": "America/New_York"
+    },
+    "2026-12-09": {
+        "city": "New York",
+        "state": "New York",
+        "country": "USA",
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "timezone": "America/New_York"
     }
 }

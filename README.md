@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### New York, New York
+### Seattle, Washington
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 33.6 °F |
-| Feels Like | 27.4 °F |
-| Humidity | 82% |
-| Wind | 4.4 mph |
+| Temperature | 51.7 °F |
+| Feels Like | 46.2 °F |
+| Humidity | 84% |
+| Wind | 11.1 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,18 +141,95 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**Boston Celtics** vs **Atlanta Hawks**  
-Status: Final  
-Time: 2026-12-09T00:00Z  
-Venue: State Farm Arena  
-Location: Atlanta, GA  
+**New York Knicks** vs **Charlotte Hornets**  
+Status: Scheduled  
+Time: 2026-12-11T00:00Z  
+Venue: Spectrum Center  
+Location: Charlotte, NC  
 
 ---
-**San Antonio Spurs** vs **Memphis Grizzlies**  
-Status: Final  
-Time: 2026-12-09T02:30Z  
-Venue: FedExForum  
-Location: Memphis, TN  
+**Chicago Bulls** vs **Orlando Magic**  
+Status: Scheduled  
+Time: 2026-12-11T00:00Z  
+Venue: Kia Center  
+Location: Orlando, FL  
+
+---
+**Indiana Pacers** vs **Washington Wizards**  
+Status: Scheduled  
+Time: 2026-12-11T00:00Z  
+Venue: Capital One Arena  
+Location: Washington, DC  
+
+---
+**Detroit Pistons** vs **Philadelphia 76ers**  
+Status: Scheduled  
+Time: 2026-12-11T00:00Z  
+Venue: Xfinity Mobile Arena  
+Location: Philadelphia, PA  
+
+---
+**New Orleans Pelicans** vs **Brooklyn Nets**  
+Status: Scheduled  
+Time: 2026-12-11T00:30Z  
+Venue: Barclays Center  
+Location: Brooklyn, NY  
+
+---
+**Cleveland Cavaliers** vs **Miami Heat**  
+Status: Scheduled  
+Time: 2026-12-11T00:30Z  
+Venue: Kaseya Center  
+Location: Miami, FL  
+
+---
+**Toronto Raptors** vs **Milwaukee Bucks**  
+Status: Scheduled  
+Time: 2026-12-11T01:00Z  
+Venue: Fiserv Forum  
+Location: Milwaukee, WI  
+
+---
+**Portland Trail Blazers** vs **Dallas Mavericks**  
+Status: Scheduled  
+Time: 2026-12-11T01:00Z  
+Venue: American Airlines Center  
+Location: Dallas, TX  
+
+---
+**Oklahoma City Thunder** vs **Phoenix Suns**  
+Status: Scheduled  
+Time: 2026-12-11T02:00Z  
+Venue: Mortgage Matchup Center  
+Location: Phoenix, AZ  
+
+---
+**Denver Nuggets** vs **Golden State Warriors**  
+Status: Scheduled  
+Time: 2026-12-11T03:00Z  
+Venue: Chase Center  
+Location: San Francisco, CA  
+
+---
+**Utah Jazz** vs **Los Angeles Lakers**  
+Status: Scheduled  
+Time: 2026-12-11T03:00Z  
+Venue: crypto.com Arena  
+Location: Los Angeles, CA  
+
+---
+**Minnesota Timberwolves** vs **Sacramento Kings**  
+Status: Scheduled  
+Time: 2026-12-11T03:00Z  
+Venue: Golden 1 Center  
+Location: Sacramento, CA  
+
+---
+**Houston Rockets** vs **LA Clippers**  
+Status: Scheduled  
+Time: 2026-12-11T03:30Z  
+Venue: Intuit Dome  
+Location: Inglewood, CA  
 
 ---
 
@@ -269,8 +346,8 @@ Location: Jacksonville, FL
 
 | Item | Value |
 |---|---|
-| Last update | December 09, 2026 at 12:06 PM |
-| Daily location | New York |
+| Last update | December 10, 2026 at 03:50 AM |
+| Daily location | Seattle |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

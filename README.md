@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 42.3 °F |
-| Feels Like | 33.9 °F |
-| Humidity | 80% |
-| Wind | 12.7 mph |
+| Temperature | 41.5 °F |
+| Feels Like | 35.4 °F |
+| Humidity | 81% |
+| Wind | 7.0 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -346,7 +346,7 @@ Location: Jacksonville, FL
 
 | Item | Value |
 |---|---|
-| Last update | December 11, 2026 at 06:18 AM |
+| Last update | December 11, 2026 at 09:33 AM |
 | Daily location | Seattle |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

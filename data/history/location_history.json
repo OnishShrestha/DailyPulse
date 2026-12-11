@@ -878,5 +878,13 @@
         "latitude": 47.6062,
         "longitude": -122.3321,
         "timezone": "America/Los_Angeles"
+    },
+    "2026-12-11": {
+        "city": "Seattle",
+        "state": "Washington",
+        "country": "USA",
+        "latitude": 47.6062,
+        "longitude": -122.3321,
+        "timezone": "America/Los_Angeles"
     }
 }

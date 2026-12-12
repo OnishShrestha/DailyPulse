@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 34.5 °F |
-| Feels Like | 28.5 °F |
-| Humidity | 74% |
-| Wind | 3.5 mph |
+| Temperature | 44.3 °F |
+| Feels Like | 39.3 °F |
+| Humidity | 63% |
+| Wind | 3.1 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -262,7 +262,7 @@ Location: Jacksonville, FL
 
 | Item | Value |
 |---|---|
-| Last update | December 12, 2026 at 09:59 AM |
+| Last update | December 12, 2026 at 03:10 PM |
 | Daily location | Atlanta |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

@@ -886,5 +886,13 @@
         "latitude": 47.6062,
         "longitude": -122.3321,
         "timezone": "America/Los_Angeles"
+    },
+    "2026-12-12": {
+        "city": "Atlanta",
+        "state": "Georgia",
+        "country": "USA",
+        "latitude": 33.749,
+        "longitude": -84.388,
+        "timezone": "America/New_York"
     }
 }

@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 22.5 °F |
-| Feels Like | 14.1 °F |
-| Humidity | 82% |
-| Wind | 6.8 mph |
+| Temperature | 21.3 °F |
+| Feels Like | 10.7 °F |
+| Humidity | 63% |
+| Wind | 10.7 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -311,7 +311,7 @@ Location: Jacksonville, FL
 
 | Item | Value |
 |---|---|
-| Last update | December 13, 2026 at 07:51 AM |
+| Last update | December 13, 2026 at 01:57 PM |
 | Daily location | Minneapolis |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

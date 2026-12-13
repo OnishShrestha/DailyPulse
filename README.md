@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 26.3 °F |
-| Feels Like | 16.7 °F |
-| Humidity | 70% |
-| Wind | 9.6 mph |
+| Temperature | 22.5 °F |
+| Feels Like | 14.1 °F |
+| Humidity | 82% |
+| Wind | 6.8 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -184,14 +184,14 @@ Location: Phoenix, AZ
 
 ---
 **Denver Nuggets** vs **Utah Jazz**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-13T02:30Z  
 Venue: Delta Center  
 Location: Salt Lake City, UT  
 
 ---
 **Atlanta Hawks** vs **Portland Trail Blazers**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-13T03:00Z  
 Venue: Moda Center  
 Location: Portland, OR  
@@ -199,13 +199,6 @@ Location: Portland, OR
 ---
 
 ## 🏈 NFL
-**Minnesota Vikings** vs **New England Patriots**  
-Status: Final  
-Time: 2026-12-11T01:15Z  
-Venue: Gillette Stadium  
-Location: Foxborough, MA  
-
----
 **Kansas City Chiefs** vs **Cincinnati Bengals**  
 Status: Scheduled  
 Time: 2026-12-13T18:00Z  
@@ -297,6 +290,13 @@ Venue: Lambeau Field
 Location: Green Bay, WI  
 
 ---
+**Minnesota Vikings** vs **New England Patriots**  
+Status: Final  
+Time: 2026-12-11T01:15Z  
+Venue: Gillette Stadium  
+Location: Foxborough, MA  
+
+---
 **Pittsburgh Steelers** vs **Jacksonville Jaguars**  
 Status: Scheduled  
 Time: 2026-12-15T01:15Z  
@@ -311,7 +311,7 @@ Location: Jacksonville, FL
 
 | Item | Value |
 |---|---|
-| Last update | December 13, 2026 at 04:58 AM |
+| Last update | December 13, 2026 at 07:51 AM |
 | Daily location | Minneapolis |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

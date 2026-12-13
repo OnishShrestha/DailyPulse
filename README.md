@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Atlanta, Georgia
+### Minneapolis, Minnesota
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 44.3 °F |
-| Feels Like | 39.3 °F |
-| Humidity | 63% |
-| Wind | 3.1 mph |
+| Temperature | 26.3 °F |
+| Feels Like | 16.7 °F |
+| Humidity | 70% |
+| Wind | 9.6 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,11 +141,60 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**San Antonio Spurs** vs **Boston Celtics**  
+**Milwaukee Bucks** vs **Memphis Grizzlies**  
 Status: Final  
-Time: 2026-12-12T01:00Z  
-Venue: Hinkle Fieldhouse  
-Location: Indianapolis, IN  
+Time: 2026-12-12T22:00Z  
+Venue: FedExForum  
+Location: Memphis, TN  
+
+---
+**Charlotte Hornets** vs **Washington Wizards**  
+Status: Final  
+Time: 2026-12-13T00:00Z  
+Venue: Capital One Arena  
+Location: Washington, DC  
+
+---
+**Orlando Magic** vs **Philadelphia 76ers**  
+Status: Final  
+Time: 2026-12-13T00:30Z  
+Venue: Xfinity Mobile Arena  
+Location: Philadelphia, PA  
+
+---
+**Golden State Warriors** vs **Cleveland Cavaliers**  
+Status: Final  
+Time: 2026-12-13T01:00Z  
+Venue: Rocket Arena  
+Location: Cleveland, OH  
+
+---
+**New York Knicks** vs **Miami Heat**  
+Status: Final  
+Time: 2026-12-13T01:30Z  
+Venue: Kaseya Center  
+Location: Miami, FL  
+
+---
+**Minnesota Timberwolves** vs **Phoenix Suns**  
+Status: Final  
+Time: 2026-12-13T02:00Z  
+Venue: Mortgage Matchup Center  
+Location: Phoenix, AZ  
+
+---
+**Denver Nuggets** vs **Utah Jazz**  
+Status: In Progress  
+Time: 2026-12-13T02:30Z  
+Venue: Delta Center  
+Location: Salt Lake City, UT  
+
+---
+**Atlanta Hawks** vs **Portland Trail Blazers**  
+Status: In Progress  
+Time: 2026-12-13T03:00Z  
+Venue: Moda Center  
+Location: Portland, OR  
 
 ---
 
@@ -262,8 +311,8 @@ Location: Jacksonville, FL
 
 | Item | Value |
 |---|---|
-| Last update | December 12, 2026 at 03:10 PM |
-| Daily location | Atlanta |
+| Last update | December 13, 2026 at 04:58 AM |
+| Daily location | Minneapolis |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

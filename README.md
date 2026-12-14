@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 46.2 °F |
-| Feels Like | 40.1 °F |
-| Humidity | 64% |
-| Wind | 6.5 mph |
+| Temperature | 43.5 °F |
+| Feels Like | 38.9 °F |
+| Humidity | 67% |
+| Wind | 2.3 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -297,7 +297,7 @@ Location: Green Bay, WI
 
 | Item | Value |
 |---|---|
-| Last update | December 14, 2026 at 08:28 AM |
+| Last update | December 14, 2026 at 02:59 PM |
 | Daily location | San Francisco |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

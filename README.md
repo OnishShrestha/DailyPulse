@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 48.8 °F |
-| Feels Like | 43.7 °F |
-| Humidity | 60% |
-| Wind | 4.5 mph |
+| Temperature | 46.2 °F |
+| Feels Like | 40.1 °F |
+| Humidity | 64% |
+| Wind | 6.5 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -177,7 +177,7 @@ Location: San Antonio, TX
 
 ---
 **New Orleans Pelicans** vs **Sacramento Kings**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-14T02:00Z  
 Venue: Golden 1 Center  
 Location: Sacramento, CA  
@@ -185,11 +185,18 @@ Location: Sacramento, CA
 ---
 
 ## 🏈 NFL
-**Buffalo Bills** vs **Green Bay Packers**  
-Status: In Progress  
-Time: 2026-12-14T01:20Z  
-Venue: Lambeau Field  
-Location: Green Bay, WI  
+**Pittsburgh Steelers** vs **Jacksonville Jaguars**  
+Status: Scheduled  
+Time: 2026-12-15T01:15Z  
+Venue: EverBank Stadium  
+Location: Jacksonville, FL  
+
+---
+**Minnesota Vikings** vs **New England Patriots**  
+Status: Final  
+Time: 2026-12-11T01:15Z  
+Venue: Gillette Stadium  
+Location: Foxborough, MA  
 
 ---
 **Kansas City Chiefs** vs **Cincinnati Bengals**  
@@ -276,18 +283,11 @@ Venue: Lumen Field
 Location: Seattle, WA  
 
 ---
-**Minnesota Vikings** vs **New England Patriots**  
+**Buffalo Bills** vs **Green Bay Packers**  
 Status: Final  
-Time: 2026-12-11T01:15Z  
-Venue: Gillette Stadium  
-Location: Foxborough, MA  
-
----
-**Pittsburgh Steelers** vs **Jacksonville Jaguars**  
-Status: Scheduled  
-Time: 2026-12-15T01:15Z  
-Venue: EverBank Stadium  
-Location: Jacksonville, FL  
+Time: 2026-12-14T01:20Z  
+Venue: Lambeau Field  
+Location: Green Bay, WI  
 
 ---
 
@@ -297,7 +297,7 @@ Location: Jacksonville, FL
 
 | Item | Value |
 |---|---|
-| Last update | December 14, 2026 at 04:03 AM |
+| Last update | December 14, 2026 at 08:28 AM |
 | Daily location | San Francisco |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 29.3 °F |
-| Feels Like | 22.3 °F |
-| Humidity | 86% |
-| Wind | 5.4 mph |
+| Temperature | 29.0 °F |
+| Feels Like | 22.1 °F |
+| Humidity | 81% |
+| Wind | 4.7 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -332,7 +332,7 @@ Location: Jacksonville, FL
 
 | Item | Value |
 |---|---|
-| Last update | December 15, 2026 at 10:26 AM |
+| Last update | December 15, 2026 at 02:32 PM |
 | Daily location | Chicago |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

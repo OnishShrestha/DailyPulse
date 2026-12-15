@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### San Francisco, California
+### Chicago, Illinois
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 43.5 °F |
-| Feels Like | 38.9 °F |
-| Humidity | 67% |
-| Wind | 2.3 mph |
+| Temperature | 29.3 °F |
+| Feels Like | 22.3 °F |
+| Humidity | 86% |
+| Wind | 5.4 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,57 +141,85 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**Boston Celtics** vs **Brooklyn Nets**  
+**Toronto Raptors** vs **Charlotte Hornets**  
 Status: Final  
-Time: 2026-12-13T20:00Z  
-Venue: Barclays Center  
-Location: Brooklyn, NY  
+Time: 2026-12-15T00:00Z  
+Venue: Spectrum Center  
+Location: Charlotte, NC  
 
 ---
-**Toronto Raptors** vs **Oklahoma City Thunder**  
+**Brooklyn Nets** vs **Detroit Pistons**  
 Status: Final  
-Time: 2026-12-13T20:30Z  
-Venue: Paycom Center  
-Location: Oklahoma City, OK  
+Time: 2026-12-15T00:00Z  
+Venue: Little Caesars Arena  
+Location: Detroit, MI  
 
 ---
-**Detroit Pistons** vs **Indiana Pacers**  
+**Philadelphia 76ers** vs **Orlando Magic**  
 Status: Final  
-Time: 2026-12-13T22:00Z  
-Venue: Gainbridge Fieldhouse  
-Location: Indianapolis, IN  
+Time: 2026-12-15T00:00Z  
+Venue: Kia Center  
+Location: Orlando, FL  
 
 ---
-**Houston Rockets** vs **Chicago Bulls**  
+**Washington Wizards** vs **Boston Celtics**  
 Status: Final  
-Time: 2026-12-13T23:00Z  
+Time: 2026-12-15T00:30Z  
+Venue: TD Garden  
+Location: Boston, MA  
+
+---
+**Miami Heat** vs **Chicago Bulls**  
+Status: Final  
+Time: 2026-12-15T01:00Z  
 Venue: United Center  
 Location: Chicago, IL  
 
 ---
-**LA Clippers** vs **San Antonio Spurs**  
+**Milwaukee Bucks** vs **Dallas Mavericks**  
 Status: Final  
-Time: 2026-12-14T00:00Z  
-Venue: Frost Bank Center  
-Location: San Antonio, TX  
+Time: 2026-12-15T01:00Z  
+Venue: American Airlines Center  
+Location: Dallas, TX  
 
 ---
-**New Orleans Pelicans** vs **Sacramento Kings**  
+**Golden State Warriors** vs **Memphis Grizzlies**  
 Status: Final  
-Time: 2026-12-14T02:00Z  
-Venue: Golden 1 Center  
-Location: Sacramento, CA  
+Time: 2026-12-15T01:00Z  
+Venue: FedExForum  
+Location: Memphis, TN  
+
+---
+**New York Knicks** vs **Houston Rockets**  
+Status: Final  
+Time: 2026-12-15T01:30Z  
+Venue: Toyota Center (Houston)  
+Location: Houston, TX  
+
+---
+**Atlanta Hawks** vs **Phoenix Suns**  
+Status: Final  
+Time: 2026-12-15T02:00Z  
+Venue: Mortgage Matchup Center  
+Location: Phoenix, AZ  
+
+---
+**Minnesota Timberwolves** vs **Utah Jazz**  
+Status: Final  
+Time: 2026-12-15T02:00Z  
+Venue: Delta Center  
+Location: Salt Lake City, UT  
+
+---
+**New Orleans Pelicans** vs **Los Angeles Lakers**  
+Status: Final  
+Time: 2026-12-15T03:00Z  
+Venue: crypto.com Arena  
+Location: Los Angeles, CA  
 
 ---
 
 ## 🏈 NFL
-**Pittsburgh Steelers** vs **Jacksonville Jaguars**  
-Status: Scheduled  
-Time: 2026-12-15T01:15Z  
-Venue: EverBank Stadium  
-Location: Jacksonville, FL  
-
----
 **Minnesota Vikings** vs **New England Patriots**  
 Status: Final  
 Time: 2026-12-11T01:15Z  
@@ -290,6 +318,13 @@ Venue: Lambeau Field
 Location: Green Bay, WI  
 
 ---
+**Pittsburgh Steelers** vs **Jacksonville Jaguars**  
+Status: Final  
+Time: 2026-12-15T01:15Z  
+Venue: EverBank Stadium  
+Location: Jacksonville, FL  
+
+---
 
 ---
 
@@ -297,8 +332,8 @@ Location: Green Bay, WI
 
 | Item | Value |
 |---|---|
-| Last update | December 14, 2026 at 02:59 PM |
-| Daily location | San Francisco |
+| Last update | December 15, 2026 at 10:26 AM |
+| Daily location | Chicago |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

@@ -910,5 +910,13 @@
         "latitude": 37.7749,
         "longitude": -122.4194,
         "timezone": "America/Los_Angeles"
+    },
+    "2026-12-15": {
+        "city": "Chicago",
+        "state": "Illinois",
+        "country": "USA",
+        "latitude": 41.8781,
+        "longitude": -87.6298,
+        "timezone": "America/Chicago"
     }
 }

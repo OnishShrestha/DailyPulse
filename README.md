@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 29.0 °F |
-| Feels Like | 22.1 °F |
-| Humidity | 81% |
-| Wind | 4.7 mph |
+| Temperature | 32.3 °F |
+| Feels Like | 24.5 °F |
+| Humidity | 64% |
+| Wind | 6.3 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,81 +141,18 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**Toronto Raptors** vs **Charlotte Hornets**  
-Status: Final  
-Time: 2026-12-15T00:00Z  
-Venue: Spectrum Center  
-Location: Charlotte, NC  
+**San Antonio Spurs** vs **Cleveland Cavaliers**  
+Status: Scheduled  
+Time: 2026-12-16T01:00Z  
+Venue: Rocket Arena  
+Location: Cleveland, OH  
 
 ---
-**Brooklyn Nets** vs **Detroit Pistons**  
-Status: Final  
-Time: 2026-12-15T00:00Z  
-Venue: Little Caesars Arena  
-Location: Detroit, MI  
-
----
-**Philadelphia 76ers** vs **Orlando Magic**  
-Status: Final  
-Time: 2026-12-15T00:00Z  
-Venue: Kia Center  
-Location: Orlando, FL  
-
----
-**Washington Wizards** vs **Boston Celtics**  
-Status: Final  
-Time: 2026-12-15T00:30Z  
-Venue: TD Garden  
-Location: Boston, MA  
-
----
-**Miami Heat** vs **Chicago Bulls**  
-Status: Final  
-Time: 2026-12-15T01:00Z  
-Venue: United Center  
-Location: Chicago, IL  
-
----
-**Milwaukee Bucks** vs **Dallas Mavericks**  
-Status: Final  
-Time: 2026-12-15T01:00Z  
-Venue: American Airlines Center  
-Location: Dallas, TX  
-
----
-**Golden State Warriors** vs **Memphis Grizzlies**  
-Status: Final  
-Time: 2026-12-15T01:00Z  
-Venue: FedExForum  
-Location: Memphis, TN  
-
----
-**New York Knicks** vs **Houston Rockets**  
-Status: Final  
-Time: 2026-12-15T01:30Z  
-Venue: Toyota Center (Houston)  
-Location: Houston, TX  
-
----
-**Atlanta Hawks** vs **Phoenix Suns**  
-Status: Final  
-Time: 2026-12-15T02:00Z  
-Venue: Mortgage Matchup Center  
-Location: Phoenix, AZ  
-
----
-**Minnesota Timberwolves** vs **Utah Jazz**  
-Status: Final  
-Time: 2026-12-15T02:00Z  
-Venue: Delta Center  
-Location: Salt Lake City, UT  
-
----
-**New Orleans Pelicans** vs **Los Angeles Lakers**  
-Status: Final  
-Time: 2026-12-15T03:00Z  
-Venue: crypto.com Arena  
-Location: Los Angeles, CA  
+**Denver Nuggets** vs **Portland Trail Blazers**  
+Status: Scheduled  
+Time: 2026-12-16T04:00Z  
+Venue: Moda Center  
+Location: Portland, OR  
 
 ---
 
@@ -332,7 +269,7 @@ Location: Jacksonville, FL
 
 | Item | Value |
 |---|---|
-| Last update | December 15, 2026 at 02:32 PM |
+| Last update | December 15, 2026 at 07:53 PM |
 | Daily location | Chicago |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

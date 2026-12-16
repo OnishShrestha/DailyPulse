@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Chicago, Illinois
+### Los Angeles, California
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 32.3 °F |
-| Feels Like | 24.5 °F |
-| Humidity | 64% |
-| Wind | 6.3 mph |
+| Temperature | 57.0 °F |
+| Feels Like | 51.1 °F |
+| Humidity | 46% |
+| Wind | 6.9 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,14 +142,14 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **San Antonio Spurs** vs **Cleveland Cavaliers**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-16T01:00Z  
 Venue: Rocket Arena  
 Location: Cleveland, OH  
 
 ---
 **Denver Nuggets** vs **Portland Trail Blazers**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-16T04:00Z  
 Venue: Moda Center  
 Location: Portland, OR  
@@ -157,109 +157,116 @@ Location: Portland, OR
 ---
 
 ## 🏈 NFL
-**Minnesota Vikings** vs **New England Patriots**  
-Status: Final  
-Time: 2026-12-11T01:15Z  
-Venue: Gillette Stadium  
-Location: Foxborough, MA  
+**San Francisco 49ers** vs **Los Angeles Chargers**  
+Status: Scheduled  
+Time: 2026-12-18T01:15Z  
+Venue: SoFi Stadium  
+Location: Inglewood, CA  
 
 ---
-**Kansas City Chiefs** vs **Cincinnati Bengals**  
-Status: Final  
-Time: 2026-12-13T18:00Z  
-Venue: Paycor Stadium  
-Location: Cincinnati, OH  
-
----
-**Atlanta Falcons** vs **Cleveland Browns**  
-Status: Final  
-Time: 2026-12-13T18:00Z  
-Venue: Huntington Bank Field  
-Location: Cleveland, OH  
-
----
-**Tennessee Titans** vs **Detroit Lions**  
-Status: Final  
-Time: 2026-12-13T18:00Z  
-Venue: Ford Field  
-Location: Detroit, MI  
-
----
-**Chicago Bears** vs **Miami Dolphins**  
-Status: Final  
-Time: 2026-12-13T18:00Z  
-Venue: Hard Rock Stadium  
-Location: Miami Gardens, FL  
-
----
-**Denver Broncos** vs **New York Jets**  
-Status: Final  
-Time: 2026-12-13T18:00Z  
-Venue: MetLife Stadium  
-Location: East Rutherford, NJ  
-
----
-**Indianapolis Colts** vs **Philadelphia Eagles**  
-Status: Final  
-Time: 2026-12-13T18:00Z  
+**Seattle Seahawks** vs **Philadelphia Eagles**  
+Status: Scheduled  
+Time: 2026-12-19T22:00Z  
 Venue: Lincoln Financial Field  
 Location: Philadelphia, PA  
 
 ---
-**Houston Texans** vs **Washington Commanders**  
-Status: Final  
-Time: 2026-12-13T18:00Z  
-Venue: Northwest Stadium  
-Location: Landover, MD  
+**Chicago Bears** vs **Buffalo Bills**  
+Status: Scheduled  
+Time: 2026-12-20T01:20Z  
+Venue: Highmark Stadium  
+Location: Orchard Park, NY  
 
 ---
-**New Orleans Saints** vs **Carolina Panthers**  
-Status: Final  
-Time: 2026-12-13T18:00Z  
-Venue: Bank of America Stadium  
-Location: Charlotte, NC  
-
----
-**Tampa Bay Buccaneers** vs **Baltimore Ravens**  
-Status: Final  
-Time: 2026-12-13T18:00Z  
-Venue: M&T Bank Stadium  
-Location: Baltimore, MD  
-
----
-**Los Angeles Chargers** vs **Las Vegas Raiders**  
-Status: Final  
-Time: 2026-12-13T21:05Z  
-Venue: Allegiant Stadium  
-Location: Las Vegas, NV  
-
----
-**Los Angeles Rams** vs **San Francisco 49ers**  
-Status: Final  
-Time: 2026-12-13T21:25Z  
-Venue: Levi's Stadium  
-Location: Santa Clara, CA  
-
----
-**New York Giants** vs **Seattle Seahawks**  
-Status: Final  
-Time: 2026-12-13T21:25Z  
-Venue: Lumen Field  
-Location: Seattle, WA  
-
----
-**Buffalo Bills** vs **Green Bay Packers**  
-Status: Final  
-Time: 2026-12-14T01:20Z  
+**Miami Dolphins** vs **Green Bay Packers**  
+Status: Scheduled  
+Time: 2026-12-20T18:00Z  
 Venue: Lambeau Field  
 Location: Green Bay, WI  
 
 ---
-**Pittsburgh Steelers** vs **Jacksonville Jaguars**  
-Status: Final  
-Time: 2026-12-15T01:15Z  
-Venue: EverBank Stadium  
-Location: Jacksonville, FL  
+**Indianapolis Colts** vs **Tennessee Titans**  
+Status: Scheduled  
+Time: 2026-12-20T18:00Z  
+Venue: Nissan Stadium  
+Location: Nashville, TN  
+
+---
+**Cleveland Browns** vs **New York Giants**  
+Status: Scheduled  
+Time: 2026-12-20T18:00Z  
+Venue: MetLife Stadium  
+Location: East Rutherford, NJ  
+
+---
+**Baltimore Ravens** vs **Pittsburgh Steelers**  
+Status: Scheduled  
+Time: 2026-12-20T18:00Z  
+Venue: Acrisure Stadium  
+Location: Pittsburgh, PA  
+
+---
+**New Orleans Saints** vs **Tampa Bay Buccaneers**  
+Status: Scheduled  
+Time: 2026-12-20T18:00Z  
+Venue: Raymond James Stadium  
+Location: Tampa, FL  
+
+---
+**Atlanta Falcons** vs **Washington Commanders**  
+Status: Scheduled  
+Time: 2026-12-20T18:00Z  
+Venue: Northwest Stadium  
+Location: Landover, MD  
+
+---
+**Cincinnati Bengals** vs **Carolina Panthers**  
+Status: Scheduled  
+Time: 2026-12-20T18:00Z  
+Venue: Bank of America Stadium  
+Location: Charlotte, NC  
+
+---
+**Jacksonville Jaguars** vs **Houston Texans**  
+Status: Scheduled  
+Time: 2026-12-20T18:00Z  
+Venue: Reliant Stadium  
+Location: Houston, TX  
+
+---
+**New York Jets** vs **Arizona Cardinals**  
+Status: Scheduled  
+Time: 2026-12-20T21:05Z  
+Venue: State Farm Stadium  
+Location: Glendale, AZ  
+
+---
+**Denver Broncos** vs **Las Vegas Raiders**  
+Status: Scheduled  
+Time: 2026-12-20T21:25Z  
+Venue: Allegiant Stadium  
+Location: Las Vegas, NV  
+
+---
+**Dallas Cowboys** vs **Los Angeles Rams**  
+Status: Scheduled  
+Time: 2026-12-20T21:25Z  
+Venue: SoFi Stadium  
+Location: Inglewood, CA  
+
+---
+**Detroit Lions** vs **Minnesota Vikings**  
+Status: Scheduled  
+Time: 2026-12-21T01:20Z  
+Venue: U.S. Bank Stadium  
+Location: Minneapolis, MN  
+
+---
+**New England Patriots** vs **Kansas City Chiefs**  
+Status: Scheduled  
+Time: 2026-12-22T01:15Z  
+Venue: Arrowhead Stadium  
+Location: Kansas City, MO  
 
 ---
 
@@ -269,8 +276,8 @@ Location: Jacksonville, FL
 
 | Item | Value |
 |---|---|
-| Last update | December 15, 2026 at 07:53 PM |
-| Daily location | Chicago |
+| Last update | December 16, 2026 at 06:14 AM |
+| Daily location | Los Angeles |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

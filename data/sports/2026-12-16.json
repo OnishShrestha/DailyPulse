@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-16T06:14:17.068480",
+    "timestamp": "2026-12-16T08:52:53.323542",
     "location": {
         "city": "Los Angeles",
         "state": "California",
@@ -306,15 +306,15 @@
                 "name": "Denver Nuggets at Portland Trail Blazers",
                 "short_name": "DEN @ POR",
                 "date": "2026-12-16T04:00Z",
-                "status": "In Progress",
+                "status": "Final",
                 "state": "OR",
-                "detail": "11:09 - 4th Quarter",
+                "detail": "Final",
                 "home_team": "Portland Trail Blazers",
                 "home_abbreviation": "POR",
-                "home_score": "73",
+                "home_score": "111",
                 "away_team": "Denver Nuggets",
                 "away_abbreviation": "DEN",
-                "away_score": "96",
+                "away_score": "120",
                 "venue": "Moda Center",
                 "city": "Portland"
             }

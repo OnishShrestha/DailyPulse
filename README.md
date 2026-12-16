@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 57.0 °F |
-| Feels Like | 51.1 °F |
-| Humidity | 46% |
-| Wind | 6.9 mph |
+| Temperature | 53.8 °F |
+| Feels Like | 47.2 °F |
+| Humidity | 43% |
+| Wind | 6.6 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -149,7 +149,7 @@ Location: Cleveland, OH
 
 ---
 **Denver Nuggets** vs **Portland Trail Blazers**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-16T04:00Z  
 Venue: Moda Center  
 Location: Portland, OR  
@@ -276,7 +276,7 @@ Location: Kansas City, MO
 
 | Item | Value |
 |---|---|
-| Last update | December 16, 2026 at 06:14 AM |
+| Last update | December 16, 2026 at 08:52 AM |
 | Daily location | Los Angeles |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 53.8 °F |
-| Feels Like | 47.2 °F |
-| Humidity | 43% |
-| Wind | 6.6 mph |
+| Temperature | 51.4 °F |
+| Feels Like | 44.8 °F |
+| Humidity | 46% |
+| Wind | 6.2 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -276,7 +276,7 @@ Location: Kansas City, MO
 
 | Item | Value |
 |---|---|
-| Last update | December 16, 2026 at 08:52 AM |
+| Last update | December 16, 2026 at 11:57 AM |
 | Daily location | Los Angeles |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

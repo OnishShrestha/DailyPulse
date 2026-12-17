@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Los Angeles, California
+### Dallas, Texas
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 76.5 °F |
-| Feels Like | 71.3 °F |
-| Humidity | 21% |
-| Wind | 3.9 mph |
+| Temperature | 56.2 °F |
+| Feels Like | 48.1 °F |
+| Humidity | 37% |
+| Wind | 9.6 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,49 +142,49 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **Washington Wizards** vs **Boston Celtics**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-17T00:00Z  
 Venue: TD Garden  
 Location: Boston, MA  
 
 ---
 **LA Clippers** vs **Charlotte Hornets**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-17T00:00Z  
 Venue: Spectrum Center  
 Location: Charlotte, NC  
 
 ---
 **Phoenix Suns** vs **Detroit Pistons**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-17T00:00Z  
 Venue: Little Caesars Arena  
 Location: Detroit, MI  
 
 ---
 **Golden State Warriors** vs **Indiana Pacers**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-17T00:00Z  
 Venue: Gainbridge Fieldhouse  
 Location: Indianapolis, IN  
 
 ---
 **Cleveland Cavaliers** vs **Orlando Magic**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-17T00:00Z  
 Venue: Kia Center  
 Location: Orlando, FL  
 
 ---
 **Dallas Mavericks** vs **Brooklyn Nets**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-17T00:30Z  
 Venue: Barclays Center  
 Location: Brooklyn, NY  
 
 ---
 **San Antonio Spurs** vs **Toronto Raptors**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-17T00:30Z  
 Venue: Scotiabank Arena  
 Location: Toronto, ON  
@@ -353,8 +353,8 @@ Location: Kansas City, MO
 
 | Item | Value |
 |---|---|
-| Last update | December 16, 2026 at 09:28 PM |
-| Daily location | Los Angeles |
+| Last update | December 17, 2026 at 12:43 AM |
+| Daily location | Dallas |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 73.2 °F |
-| Feels Like | 75.0 °F |
-| Humidity | 87% |
-| Wind | 13.4 mph |
+| Temperature | 72.0 °F |
+| Feels Like | 74.6 °F |
+| Humidity | 85% |
+| Wind | 9.5 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -346,7 +346,7 @@ Location: Kansas City, MO
 
 | Item | Value |
 |---|---|
-| Last update | December 18, 2026 at 05:56 PM |
+| Last update | December 18, 2026 at 10:37 PM |
 | Daily location | Miami |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

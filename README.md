@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Miami, Florida
+### Philadelphia, Pennsylvania
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 72.0 °F |
-| Feels Like | 74.6 °F |
-| Humidity | 85% |
-| Wind | 9.5 mph |
+| Temperature | 34.9 °F |
+| Feels Like | 28.0 °F |
+| Humidity | 77% |
+| Wind | 6.1 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,84 +142,84 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **Oklahoma City Thunder** vs **Charlotte Hornets**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-19T00:00Z  
 Venue: Spectrum Center  
 Location: Charlotte, NC  
 
 ---
 **New York Knicks** vs **Washington Wizards**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-19T00:00Z  
 Venue: Capital One Arena  
 Location: Washington, DC  
 
 ---
 **Golden State Warriors** vs **Toronto Raptors**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-19T00:00Z  
 Venue: Scotiabank Arena  
 Location: Toronto, ON  
 
 ---
 **Utah Jazz** vs **Boston Celtics**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-19T00:30Z  
 Venue: TD Garden  
 Location: Boston, MA  
 
 ---
 **Orlando Magic** vs **Brooklyn Nets**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-19T00:30Z  
 Venue: Barclays Center  
 Location: Brooklyn, NY  
 
 ---
 **Cleveland Cavaliers** vs **Detroit Pistons**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-19T00:30Z  
 Venue: Little Caesars Arena  
 Location: Detroit, MI  
 
 ---
 **LA Clippers** vs **Miami Heat**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-19T01:00Z  
 Venue: Kaseya Center  
 Location: Miami, FL  
 
 ---
 **Houston Rockets** vs **Memphis Grizzlies**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-19T01:00Z  
 Venue: FedExForum  
 Location: Memphis, TN  
 
 ---
 **Phoenix Suns** vs **Milwaukee Bucks**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-19T01:00Z  
 Venue: Fiserv Forum  
 Location: Milwaukee, WI  
 
 ---
 **Los Angeles Lakers** vs **Minnesota Timberwolves**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-19T01:00Z  
 Venue: Target Center  
 Location: Minneapolis, MN  
 
 ---
 **Sacramento Kings** vs **New Orleans Pelicans**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-19T01:00Z  
 Venue: Smoothie King Center  
 Location: New Orleans, LA  
 
 ---
 **Chicago Bulls** vs **San Antonio Spurs**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-19T01:00Z  
 Venue: Frost Bank Center  
 Location: San Antonio, TX  
@@ -227,13 +227,6 @@ Location: San Antonio, TX
 ---
 
 ## 🏈 NFL
-**San Francisco 49ers** vs **Los Angeles Chargers**  
-Status: Final  
-Time: 2026-12-18T01:15Z  
-Venue: SoFi Stadium  
-Location: Inglewood, CA  
-
----
 **Seattle Seahawks** vs **Philadelphia Eagles**  
 Status: Scheduled  
 Time: 2026-12-19T22:00Z  
@@ -246,6 +239,13 @@ Status: Scheduled
 Time: 2026-12-20T01:20Z  
 Venue: Highmark Stadium  
 Location: Orchard Park, NY  
+
+---
+**San Francisco 49ers** vs **Los Angeles Chargers**  
+Status: Final  
+Time: 2026-12-18T01:15Z  
+Venue: SoFi Stadium  
+Location: Inglewood, CA  
 
 ---
 **Miami Dolphins** vs **Green Bay Packers**  
@@ -346,8 +346,8 @@ Location: Kansas City, MO
 
 | Item | Value |
 |---|---|
-| Last update | December 18, 2026 at 10:37 PM |
-| Daily location | Miami |
+| Last update | December 19, 2026 at 05:48 AM |
+| Daily location | Philadelphia |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

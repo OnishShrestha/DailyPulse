@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 61.0 °F |
-| Feels Like | 56.3 °F |
-| Humidity | 43% |
-| Wind | 4.5 mph |
+| Temperature | 72.4 °F |
+| Feels Like | 67.2 °F |
+| Humidity | 25% |
+| Wind | 4.3 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,21 +142,21 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **Washington Wizards** vs **Brooklyn Nets**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-20T20:00Z  
 Venue: Barclays Center  
 Location: Brooklyn, NY  
 
 ---
 **Houston Rockets** vs **Toronto Raptors**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-20T20:30Z  
 Venue: Scotiabank Arena  
 Location: Toronto, ON  
 
 ---
 **Phoenix Suns** vs **Memphis Grizzlies**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-20T21:00Z  
 Venue: FedExForum  
 Location: Memphis, TN  
@@ -213,81 +213,81 @@ Location: Inglewood, CA
 ---
 
 ## 🏈 NFL
-**Miami Dolphins** vs **Green Bay Packers**  
-Status: Scheduled  
-Time: 2026-12-20T18:00Z  
-Venue: Lambeau Field  
-Location: Green Bay, WI  
-
----
-**Indianapolis Colts** vs **Tennessee Titans**  
-Status: Scheduled  
-Time: 2026-12-20T18:00Z  
-Venue: Nissan Stadium  
-Location: Nashville, TN  
-
----
-**Cleveland Browns** vs **New York Giants**  
-Status: Scheduled  
-Time: 2026-12-20T18:00Z  
-Venue: MetLife Stadium  
-Location: East Rutherford, NJ  
-
----
-**Baltimore Ravens** vs **Pittsburgh Steelers**  
-Status: Scheduled  
-Time: 2026-12-20T18:00Z  
-Venue: Acrisure Stadium  
-Location: Pittsburgh, PA  
-
----
-**New Orleans Saints** vs **Tampa Bay Buccaneers**  
-Status: Scheduled  
-Time: 2026-12-20T18:00Z  
-Venue: Raymond James Stadium  
-Location: Tampa, FL  
-
----
-**Atlanta Falcons** vs **Washington Commanders**  
-Status: Scheduled  
-Time: 2026-12-20T18:00Z  
-Venue: Northwest Stadium  
-Location: Landover, MD  
-
----
-**Cincinnati Bengals** vs **Carolina Panthers**  
-Status: Scheduled  
-Time: 2026-12-20T18:00Z  
-Venue: Bank of America Stadium  
-Location: Charlotte, NC  
-
----
-**Jacksonville Jaguars** vs **Houston Texans**  
-Status: Scheduled  
-Time: 2026-12-20T18:00Z  
-Venue: Reliant Stadium  
-Location: Houston, TX  
-
----
 **New York Jets** vs **Arizona Cardinals**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-20T21:05Z  
 Venue: State Farm Stadium  
 Location: Glendale, AZ  
 
 ---
 **Denver Broncos** vs **Las Vegas Raiders**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-20T21:25Z  
 Venue: Allegiant Stadium  
 Location: Las Vegas, NV  
 
 ---
 **Dallas Cowboys** vs **Los Angeles Rams**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-20T21:25Z  
 Venue: SoFi Stadium  
 Location: Inglewood, CA  
+
+---
+**Miami Dolphins** vs **Green Bay Packers**  
+Status: Final  
+Time: 2026-12-20T18:00Z  
+Venue: Lambeau Field  
+Location: Green Bay, WI  
+
+---
+**Indianapolis Colts** vs **Tennessee Titans**  
+Status: Final  
+Time: 2026-12-20T18:00Z  
+Venue: Nissan Stadium  
+Location: Nashville, TN  
+
+---
+**Cleveland Browns** vs **New York Giants**  
+Status: Final  
+Time: 2026-12-20T18:00Z  
+Venue: MetLife Stadium  
+Location: East Rutherford, NJ  
+
+---
+**Baltimore Ravens** vs **Pittsburgh Steelers**  
+Status: Final  
+Time: 2026-12-20T18:00Z  
+Venue: Acrisure Stadium  
+Location: Pittsburgh, PA  
+
+---
+**New Orleans Saints** vs **Tampa Bay Buccaneers**  
+Status: Final  
+Time: 2026-12-20T18:00Z  
+Venue: Raymond James Stadium  
+Location: Tampa, FL  
+
+---
+**Atlanta Falcons** vs **Washington Commanders**  
+Status: Final  
+Time: 2026-12-20T18:00Z  
+Venue: Northwest Stadium  
+Location: Landover, MD  
+
+---
+**Cincinnati Bengals** vs **Carolina Panthers**  
+Status: Final  
+Time: 2026-12-20T18:00Z  
+Venue: Bank of America Stadium  
+Location: Charlotte, NC  
+
+---
+**Jacksonville Jaguars** vs **Houston Texans**  
+Status: Final  
+Time: 2026-12-20T18:00Z  
+Venue: Reliant Stadium  
+Location: Houston, TX  
 
 ---
 **Detroit Lions** vs **Minnesota Vikings**  
@@ -332,7 +332,7 @@ Location: Kansas City, MO
 
 | Item | Value |
 |---|---|
-| Last update | December 20, 2026 at 05:34 PM |
+| Last update | December 20, 2026 at 10:07 PM |
 | Daily location | Phoenix |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

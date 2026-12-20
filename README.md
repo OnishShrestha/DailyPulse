@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Philadelphia, Pennsylvania
+### Phoenix, Arizona
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 36.1 °F |
-| Feels Like | 29.4 °F |
-| Humidity | 61% |
-| Wind | 4.3 mph |
+| Temperature | 52.3 °F |
+| Feels Like | 45.8 °F |
+| Humidity | 41% |
+| Wind | 5.2 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,28 +142,28 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **Portland Trail Blazers** vs **Charlotte Hornets**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-19T23:00Z  
 Venue: Spectrum Center  
 Location: Charlotte, NC  
 
 ---
 **Orlando Magic** vs **Atlanta Hawks**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-20T00:00Z  
 Venue: State Farm Arena  
 Location: Atlanta, GA  
 
 ---
 **Chicago Bulls** vs **Dallas Mavericks**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-20T01:00Z  
 Venue: American Airlines Center  
 Location: Dallas, TX  
 
 ---
 **Los Angeles Lakers** vs **Denver Nuggets**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-20T02:00Z  
 Venue: Ball Arena  
 Location: Denver, CO  
@@ -171,27 +171,6 @@ Location: Denver, CO
 ---
 
 ## 🏈 NFL
-**Seattle Seahawks** vs **Philadelphia Eagles**  
-Status: Scheduled  
-Time: 2026-12-19T22:00Z  
-Venue: Lincoln Financial Field  
-Location: Philadelphia, PA  
-
----
-**Chicago Bears** vs **Buffalo Bills**  
-Status: Scheduled  
-Time: 2026-12-20T01:20Z  
-Venue: Highmark Stadium  
-Location: Orchard Park, NY  
-
----
-**San Francisco 49ers** vs **Los Angeles Chargers**  
-Status: Final  
-Time: 2026-12-18T01:15Z  
-Venue: SoFi Stadium  
-Location: Inglewood, CA  
-
----
 **Miami Dolphins** vs **Green Bay Packers**  
 Status: Scheduled  
 Time: 2026-12-20T18:00Z  
@@ -276,6 +255,27 @@ Venue: U.S. Bank Stadium
 Location: Minneapolis, MN  
 
 ---
+**San Francisco 49ers** vs **Los Angeles Chargers**  
+Status: Final  
+Time: 2026-12-18T01:15Z  
+Venue: SoFi Stadium  
+Location: Inglewood, CA  
+
+---
+**Seattle Seahawks** vs **Philadelphia Eagles**  
+Status: Final  
+Time: 2026-12-19T22:00Z  
+Venue: Lincoln Financial Field  
+Location: Philadelphia, PA  
+
+---
+**Chicago Bears** vs **Buffalo Bills**  
+Status: Final  
+Time: 2026-12-20T01:20Z  
+Venue: Highmark Stadium  
+Location: Orchard Park, NY  
+
+---
 **New England Patriots** vs **Kansas City Chiefs**  
 Status: Scheduled  
 Time: 2026-12-22T01:15Z  
@@ -290,8 +290,8 @@ Location: Kansas City, MO
 
 | Item | Value |
 |---|---|
-| Last update | December 19, 2026 at 09:52 PM |
-| Daily location | Philadelphia |
+| Last update | December 20, 2026 at 05:45 AM |
+| Daily location | Phoenix |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

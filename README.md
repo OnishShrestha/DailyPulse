@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 52.3 °F |
-| Feels Like | 45.8 °F |
-| Humidity | 41% |
-| Wind | 5.2 mph |
+| Temperature | 61.0 °F |
+| Feels Like | 56.3 °F |
+| Humidity | 43% |
+| Wind | 4.5 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,32 +141,74 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**Portland Trail Blazers** vs **Charlotte Hornets**  
-Status: Final  
-Time: 2026-12-19T23:00Z  
-Venue: Spectrum Center  
-Location: Charlotte, NC  
+**Washington Wizards** vs **Brooklyn Nets**  
+Status: Scheduled  
+Time: 2026-12-20T20:00Z  
+Venue: Barclays Center  
+Location: Brooklyn, NY  
 
 ---
-**Orlando Magic** vs **Atlanta Hawks**  
-Status: Final  
-Time: 2026-12-20T00:00Z  
+**Houston Rockets** vs **Toronto Raptors**  
+Status: Scheduled  
+Time: 2026-12-20T20:30Z  
+Venue: Scotiabank Arena  
+Location: Toronto, ON  
+
+---
+**Phoenix Suns** vs **Memphis Grizzlies**  
+Status: Scheduled  
+Time: 2026-12-20T21:00Z  
+Venue: FedExForum  
+Location: Memphis, TN  
+
+---
+**Utah Jazz** vs **Cleveland Cavaliers**  
+Status: Scheduled  
+Time: 2026-12-20T23:00Z  
+Venue: Rocket Arena  
+Location: Cleveland, OH  
+
+---
+**Sacramento Kings** vs **Miami Heat**  
+Status: Scheduled  
+Time: 2026-12-20T23:00Z  
+Venue: Kaseya Center  
+Location: Miami, FL  
+
+---
+**Oklahoma City Thunder** vs **Atlanta Hawks**  
+Status: Scheduled  
+Time: 2026-12-21T00:00Z  
 Venue: State Farm Arena  
 Location: Atlanta, GA  
 
 ---
-**Chicago Bulls** vs **Dallas Mavericks**  
-Status: Final  
-Time: 2026-12-20T01:00Z  
-Venue: American Airlines Center  
-Location: Dallas, TX  
+**San Antonio Spurs** vs **New Orleans Pelicans**  
+Status: Scheduled  
+Time: 2026-12-21T00:00Z  
+Venue: Smoothie King Center  
+Location: New Orleans, LA  
 
 ---
-**Los Angeles Lakers** vs **Denver Nuggets**  
-Status: Final  
-Time: 2026-12-20T02:00Z  
-Venue: Ball Arena  
-Location: Denver, CO  
+**Detroit Pistons** vs **Boston Celtics**  
+Status: Scheduled  
+Time: 2026-12-21T01:00Z  
+Venue: TD Garden  
+Location: Boston, MA  
+
+---
+**Golden State Warriors** vs **Milwaukee Bucks**  
+Status: Scheduled  
+Time: 2026-12-21T01:00Z  
+Venue: Fiserv Forum  
+Location: Milwaukee, WI  
+
+---
+**Indiana Pacers** vs **LA Clippers**  
+Status: Scheduled  
+Time: 2026-12-21T03:00Z  
+Venue: Intuit Dome  
+Location: Inglewood, CA  
 
 ---
 
@@ -290,7 +332,7 @@ Location: Kansas City, MO
 
 | Item | Value |
 |---|---|
-| Last update | December 20, 2026 at 05:45 AM |
+| Last update | December 20, 2026 at 05:34 PM |
 | Daily location | Phoenix |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

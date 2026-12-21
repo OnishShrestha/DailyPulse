@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Phoenix, Arizona
+### Los Angeles, California
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 72.4 °F |
-| Feels Like | 67.2 °F |
-| Humidity | 25% |
-| Wind | 4.3 mph |
+| Temperature | 61.7 °F |
+| Feels Like | 63.6 °F |
+| Humidity | 85% |
+| Wind | 1.1 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,70 +142,70 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **Washington Wizards** vs **Brooklyn Nets**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-20T20:00Z  
 Venue: Barclays Center  
 Location: Brooklyn, NY  
 
 ---
 **Houston Rockets** vs **Toronto Raptors**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-20T20:30Z  
 Venue: Scotiabank Arena  
 Location: Toronto, ON  
 
 ---
 **Phoenix Suns** vs **Memphis Grizzlies**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-20T21:00Z  
 Venue: FedExForum  
 Location: Memphis, TN  
 
 ---
 **Utah Jazz** vs **Cleveland Cavaliers**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-20T23:00Z  
 Venue: Rocket Arena  
 Location: Cleveland, OH  
 
 ---
 **Sacramento Kings** vs **Miami Heat**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-20T23:00Z  
 Venue: Kaseya Center  
 Location: Miami, FL  
 
 ---
 **Oklahoma City Thunder** vs **Atlanta Hawks**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-21T00:00Z  
 Venue: State Farm Arena  
 Location: Atlanta, GA  
 
 ---
 **San Antonio Spurs** vs **New Orleans Pelicans**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-21T00:00Z  
 Venue: Smoothie King Center  
 Location: New Orleans, LA  
 
 ---
 **Detroit Pistons** vs **Boston Celtics**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-21T01:00Z  
 Venue: TD Garden  
 Location: Boston, MA  
 
 ---
 **Golden State Warriors** vs **Milwaukee Bucks**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-21T01:00Z  
 Venue: Fiserv Forum  
 Location: Milwaukee, WI  
 
 ---
 **Indiana Pacers** vs **LA Clippers**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-21T03:00Z  
 Venue: Intuit Dome  
 Location: Inglewood, CA  
@@ -213,25 +213,32 @@ Location: Inglewood, CA
 ---
 
 ## 🏈 NFL
-**New York Jets** vs **Arizona Cardinals**  
-Status: In Progress  
-Time: 2026-12-20T21:05Z  
-Venue: State Farm Stadium  
-Location: Glendale, AZ  
+**New England Patriots** vs **Kansas City Chiefs**  
+Status: Scheduled  
+Time: 2026-12-22T01:15Z  
+Venue: Arrowhead Stadium  
+Location: Kansas City, MO  
 
 ---
-**Denver Broncos** vs **Las Vegas Raiders**  
-Status: In Progress  
-Time: 2026-12-20T21:25Z  
-Venue: Allegiant Stadium  
-Location: Las Vegas, NV  
-
----
-**Dallas Cowboys** vs **Los Angeles Rams**  
-Status: In Progress  
-Time: 2026-12-20T21:25Z  
+**San Francisco 49ers** vs **Los Angeles Chargers**  
+Status: Final  
+Time: 2026-12-18T01:15Z  
 Venue: SoFi Stadium  
 Location: Inglewood, CA  
+
+---
+**Seattle Seahawks** vs **Philadelphia Eagles**  
+Status: Final  
+Time: 2026-12-19T22:00Z  
+Venue: Lincoln Financial Field  
+Location: Philadelphia, PA  
+
+---
+**Chicago Bears** vs **Buffalo Bills**  
+Status: Final  
+Time: 2026-12-20T01:20Z  
+Venue: Highmark Stadium  
+Location: Orchard Park, NY  
 
 ---
 **Miami Dolphins** vs **Green Bay Packers**  
@@ -290,39 +297,32 @@ Venue: Reliant Stadium
 Location: Houston, TX  
 
 ---
-**Detroit Lions** vs **Minnesota Vikings**  
-Status: Scheduled  
-Time: 2026-12-21T01:20Z  
-Venue: U.S. Bank Stadium  
-Location: Minneapolis, MN  
+**New York Jets** vs **Arizona Cardinals**  
+Status: Final  
+Time: 2026-12-20T21:05Z  
+Venue: State Farm Stadium  
+Location: Glendale, AZ  
 
 ---
-**San Francisco 49ers** vs **Los Angeles Chargers**  
+**Denver Broncos** vs **Las Vegas Raiders**  
 Status: Final  
-Time: 2026-12-18T01:15Z  
+Time: 2026-12-20T21:25Z  
+Venue: Allegiant Stadium  
+Location: Las Vegas, NV  
+
+---
+**Dallas Cowboys** vs **Los Angeles Rams**  
+Status: Final  
+Time: 2026-12-20T21:25Z  
 Venue: SoFi Stadium  
 Location: Inglewood, CA  
 
 ---
-**Seattle Seahawks** vs **Philadelphia Eagles**  
+**Detroit Lions** vs **Minnesota Vikings**  
 Status: Final  
-Time: 2026-12-19T22:00Z  
-Venue: Lincoln Financial Field  
-Location: Philadelphia, PA  
-
----
-**Chicago Bears** vs **Buffalo Bills**  
-Status: Final  
-Time: 2026-12-20T01:20Z  
-Venue: Highmark Stadium  
-Location: Orchard Park, NY  
-
----
-**New England Patriots** vs **Kansas City Chiefs**  
-Status: Scheduled  
-Time: 2026-12-22T01:15Z  
-Venue: Arrowhead Stadium  
-Location: Kansas City, MO  
+Time: 2026-12-21T01:20Z  
+Venue: U.S. Bank Stadium  
+Location: Minneapolis, MN  
 
 ---
 
@@ -332,8 +332,8 @@ Location: Kansas City, MO
 
 | Item | Value |
 |---|---|
-| Last update | December 20, 2026 at 10:07 PM |
-| Daily location | Phoenix |
+| Last update | December 21, 2026 at 06:34 AM |
+| Daily location | Los Angeles |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

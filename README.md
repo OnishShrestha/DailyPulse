@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 35.8 °F |
-| Feels Like | 27.9 °F |
-| Humidity | 50% |
-| Wind | 5.9 mph |
+| Temperature | 46.5 °F |
+| Feels Like | 40.7 °F |
+| Humidity | 46% |
+| Wind | 3.2 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,74 +141,25 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**Philadelphia 76ers** vs **Charlotte Hornets**  
-Status: Final  
-Time: 2026-12-22T00:00Z  
-Venue: Spectrum Center  
-Location: Charlotte, NC  
+**Toronto Raptors** vs **Washington Wizards**  
+Status: Scheduled  
+Time: 2026-12-23T00:00Z  
+Venue: Capital One Arena  
+Location: Washington, DC  
 
 ---
-**New York Knicks** vs **Cleveland Cavaliers**  
-Status: Final  
-Time: 2026-12-22T00:00Z  
-Venue: Rocket Arena  
-Location: Cleveland, OH  
+**Detroit Pistons** vs **Oklahoma City Thunder**  
+Status: Scheduled  
+Time: 2026-12-23T01:00Z  
+Venue: Paycom Center  
+Location: Oklahoma City, OK  
 
 ---
-**Sacramento Kings** vs **Orlando Magic**  
-Status: Final  
-Time: 2026-12-22T00:00Z  
-Venue: Kia Center  
-Location: Orlando, FL  
-
----
-**Portland Trail Blazers** vs **Brooklyn Nets**  
-Status: Final  
-Time: 2026-12-22T00:30Z  
-Venue: Barclays Center  
-Location: Brooklyn, NY  
-
----
-**Chicago Bulls** vs **Miami Heat**  
-Status: Final  
-Time: 2026-12-22T00:30Z  
-Venue: Kaseya Center  
-Location: Miami, FL  
-
----
-**Phoenix Suns** vs **Minnesota Timberwolves**  
-Status: Final  
-Time: 2026-12-22T01:00Z  
-Venue: Target Center  
-Location: Minneapolis, MN  
-
----
-**Memphis Grizzlies** vs **New Orleans Pelicans**  
-Status: Final  
-Time: 2026-12-22T01:00Z  
-Venue: Smoothie King Center  
-Location: New Orleans, LA  
-
----
-**Milwaukee Bucks** vs **San Antonio Spurs**  
-Status: Final  
-Time: 2026-12-22T01:00Z  
-Venue: Frost Bank Center  
-Location: San Antonio, TX  
-
----
-**Indiana Pacers** vs **Los Angeles Lakers**  
-Status: Final  
-Time: 2026-12-22T03:00Z  
-Venue: crypto.com Arena  
-Location: Los Angeles, CA  
-
----
-**Denver Nuggets** vs **LA Clippers**  
-Status: Final  
-Time: 2026-12-22T03:30Z  
-Venue: Intuit Dome  
-Location: Inglewood, CA  
+**Dallas Mavericks** vs **Golden State Warriors**  
+Status: Scheduled  
+Time: 2026-12-23T03:30Z  
+Venue: Chase Center  
+Location: San Francisco, CA  
 
 ---
 
@@ -332,7 +283,7 @@ Location: Kansas City, MO
 
 | Item | Value |
 |---|---|
-| Last update | December 22, 2026 at 07:08 AM |
+| Last update | December 22, 2026 at 07:45 PM |
 | Daily location | New York |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

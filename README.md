@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Los Angeles, California
+### New York, New York
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 62.6 °F |
-| Feels Like | 54.8 °F |
-| Humidity | 37% |
-| Wind | 11.0 mph |
+| Temperature | 43.8 °F |
+| Feels Like | 34.0 °F |
+| Humidity | 24% |
+| Wind | 8.6 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,56 +142,56 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **Philadelphia 76ers** vs **Charlotte Hornets**  
-Status: Scheduled  
+Status: Halftime  
 Time: 2026-12-22T00:00Z  
 Venue: Spectrum Center  
 Location: Charlotte, NC  
 
 ---
 **New York Knicks** vs **Cleveland Cavaliers**  
-Status: Scheduled  
+Status: Halftime  
 Time: 2026-12-22T00:00Z  
 Venue: Rocket Arena  
 Location: Cleveland, OH  
 
 ---
 **Sacramento Kings** vs **Orlando Magic**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-22T00:00Z  
 Venue: Kia Center  
 Location: Orlando, FL  
 
 ---
 **Portland Trail Blazers** vs **Brooklyn Nets**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-22T00:30Z  
 Venue: Barclays Center  
 Location: Brooklyn, NY  
 
 ---
 **Chicago Bulls** vs **Miami Heat**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-22T00:30Z  
 Venue: Kaseya Center  
 Location: Miami, FL  
 
 ---
 **Phoenix Suns** vs **Minnesota Timberwolves**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-22T01:00Z  
 Venue: Target Center  
 Location: Minneapolis, MN  
 
 ---
 **Memphis Grizzlies** vs **New Orleans Pelicans**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-22T01:00Z  
 Venue: Smoothie King Center  
 Location: New Orleans, LA  
 
 ---
 **Milwaukee Bucks** vs **San Antonio Spurs**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-22T01:00Z  
 Venue: Frost Bank Center  
 Location: San Antonio, TX  
@@ -332,8 +332,8 @@ Location: Minneapolis, MN
 
 | Item | Value |
 |---|---|
-| Last update | December 21, 2026 at 09:23 PM |
-| Daily location | Los Angeles |
+| Last update | December 22, 2026 at 01:11 AM |
+| Daily location | New York |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

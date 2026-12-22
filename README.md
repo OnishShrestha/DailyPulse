@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 43.8 °F |
-| Feels Like | 34.0 °F |
-| Humidity | 24% |
-| Wind | 8.6 mph |
+| Temperature | 35.8 °F |
+| Feels Like | 27.9 °F |
+| Humidity | 50% |
+| Wind | 5.9 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,70 +142,70 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **Philadelphia 76ers** vs **Charlotte Hornets**  
-Status: Halftime  
+Status: Final  
 Time: 2026-12-22T00:00Z  
 Venue: Spectrum Center  
 Location: Charlotte, NC  
 
 ---
 **New York Knicks** vs **Cleveland Cavaliers**  
-Status: Halftime  
+Status: Final  
 Time: 2026-12-22T00:00Z  
 Venue: Rocket Arena  
 Location: Cleveland, OH  
 
 ---
 **Sacramento Kings** vs **Orlando Magic**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-22T00:00Z  
 Venue: Kia Center  
 Location: Orlando, FL  
 
 ---
 **Portland Trail Blazers** vs **Brooklyn Nets**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-22T00:30Z  
 Venue: Barclays Center  
 Location: Brooklyn, NY  
 
 ---
 **Chicago Bulls** vs **Miami Heat**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-22T00:30Z  
 Venue: Kaseya Center  
 Location: Miami, FL  
 
 ---
 **Phoenix Suns** vs **Minnesota Timberwolves**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-22T01:00Z  
 Venue: Target Center  
 Location: Minneapolis, MN  
 
 ---
 **Memphis Grizzlies** vs **New Orleans Pelicans**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-22T01:00Z  
 Venue: Smoothie King Center  
 Location: New Orleans, LA  
 
 ---
 **Milwaukee Bucks** vs **San Antonio Spurs**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-22T01:00Z  
 Venue: Frost Bank Center  
 Location: San Antonio, TX  
 
 ---
 **Indiana Pacers** vs **Los Angeles Lakers**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-22T03:00Z  
 Venue: crypto.com Arena  
 Location: Los Angeles, CA  
 
 ---
 **Denver Nuggets** vs **LA Clippers**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-22T03:30Z  
 Venue: Intuit Dome  
 Location: Inglewood, CA  
@@ -213,13 +213,6 @@ Location: Inglewood, CA
 ---
 
 ## 🏈 NFL
-**New England Patriots** vs **Kansas City Chiefs**  
-Status: Scheduled  
-Time: 2026-12-22T01:15Z  
-Venue: Arrowhead Stadium  
-Location: Kansas City, MO  
-
----
 **San Francisco 49ers** vs **Los Angeles Chargers**  
 Status: Final  
 Time: 2026-12-18T01:15Z  
@@ -325,6 +318,13 @@ Venue: U.S. Bank Stadium
 Location: Minneapolis, MN  
 
 ---
+**New England Patriots** vs **Kansas City Chiefs**  
+Status: Final  
+Time: 2026-12-22T01:15Z  
+Venue: Arrowhead Stadium  
+Location: Kansas City, MO  
+
+---
 
 ---
 
@@ -332,7 +332,7 @@ Location: Minneapolis, MN
 
 | Item | Value |
 |---|---|
-| Last update | December 22, 2026 at 01:11 AM |
+| Last update | December 22, 2026 at 07:08 AM |
 | Daily location | New York |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

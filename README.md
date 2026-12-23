@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 49.2 °F |
-| Feels Like | 44.7 °F |
-| Humidity | 72% |
-| Wind | 5.1 mph |
+| Temperature | 43.0 °F |
+| Feels Like | 38.5 °F |
+| Humidity | 85% |
+| Wind | 4.5 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -367,7 +367,7 @@ Location: Detroit, MI
 
 | Item | Value |
 |---|---|
-| Last update | December 23, 2026 at 07:24 PM |
+| Last update | December 23, 2026 at 11:38 PM |
 | Daily location | Boston |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

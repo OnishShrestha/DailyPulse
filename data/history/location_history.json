@@ -974,5 +974,13 @@
         "latitude": 40.7128,
         "longitude": -74.006,
         "timezone": "America/New_York"
+    },
+    "2026-12-23": {
+        "city": "Boston",
+        "state": "Massachusetts",
+        "country": "USA",
+        "latitude": 42.3601,
+        "longitude": -71.0589,
+        "timezone": "America/New_York"
     }
 }

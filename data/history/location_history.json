@@ -982,5 +982,13 @@
         "latitude": 42.3601,
         "longitude": -71.0589,
         "timezone": "America/New_York"
+    },
+    "2026-12-24": {
+        "city": "Minneapolis",
+        "state": "Minnesota",
+        "country": "USA",
+        "latitude": 44.9778,
+        "longitude": -93.265,
+        "timezone": "America/Chicago"
     }
 }

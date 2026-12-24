@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 14.1 °F |
-| Feels Like | 1.4 °F |
-| Humidity | 74% |
-| Wind | 15.1 mph |
+| Temperature | 8.1 °F |
+| Feels Like | -2.1 °F |
+| Humidity | 71% |
+| Wind | 8.3 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -297,7 +297,7 @@ Location: Detroit, MI
 
 | Item | Value |
 |---|---|
-| Last update | December 24, 2026 at 07:20 PM |
+| Last update | December 24, 2026 at 11:20 PM |
 | Daily location | Minneapolis |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

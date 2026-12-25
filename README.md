@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 53.8 °F |
-| Feels Like | 47.2 °F |
-| Humidity | 26% |
-| Wind | 2.8 mph |
+| Temperature | 62.2 °F |
+| Feels Like | 56.0 °F |
+| Humidity | 16% |
+| Wind | 1.1 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,21 +142,21 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **San Antonio Spurs** vs **New York Knicks**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-25T17:00Z  
 Venue: Madison Square Garden  
 Location: New York, NY  
 
 ---
 **Miami Heat** vs **Boston Celtics**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-25T19:30Z  
 Venue: TD Garden  
 Location: Boston, MA  
 
 ---
 **Philadelphia 76ers** vs **Los Angeles Lakers**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-25T22:00Z  
 Venue: crypto.com Arena  
 Location: Los Angeles, CA  
@@ -178,18 +178,18 @@ Location: San Francisco, CA
 ---
 
 ## 🏈 NFL
-**Green Bay Packers** vs **Chicago Bears**  
-Status: In Progress  
-Time: 2026-12-25T18:00Z  
-Venue: Soldier Field  
-Location: Chicago, IL  
-
----
 **Buffalo Bills** vs **Denver Broncos**  
-Status: Scheduled  
+Status: Halftime  
 Time: 2026-12-25T21:30Z  
 Venue: Empower Field at Mile High  
 Location: Denver, CO  
+
+---
+**Green Bay Packers** vs **Chicago Bears**  
+Status: Final  
+Time: 2026-12-25T18:00Z  
+Venue: Soldier Field  
+Location: Chicago, IL  
 
 ---
 **Los Angeles Rams** vs **Seattle Seahawks**  
@@ -297,7 +297,7 @@ Location: Detroit, MI
 
 | Item | Value |
 |---|---|
-| Last update | December 25, 2026 at 07:08 PM |
+| Last update | December 25, 2026 at 11:16 PM |
 | Daily location | Phoenix |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

@@ -990,5 +990,13 @@
         "latitude": 44.9778,
         "longitude": -93.265,
         "timezone": "America/Chicago"
+    },
+    "2026-12-25": {
+        "city": "Phoenix",
+        "state": "Arizona",
+        "country": "USA",
+        "latitude": 33.4484,
+        "longitude": -112.074,
+        "timezone": "America/Phoenix"
     }
 }

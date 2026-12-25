@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 37.9 °F |
-| Feels Like | 31.1 °F |
-| Humidity | 34% |
-| Wind | 2.0 mph |
+| Temperature | 53.8 °F |
+| Feels Like | 47.2 °F |
+| Humidity | 26% |
+| Wind | 2.8 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,7 +142,7 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **San Antonio Spurs** vs **New York Knicks**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-25T17:00Z  
 Venue: Madison Square Garden  
 Location: New York, NY  
@@ -179,7 +179,7 @@ Location: San Francisco, CA
 
 ## 🏈 NFL
 **Green Bay Packers** vs **Chicago Bears**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-25T18:00Z  
 Venue: Soldier Field  
 Location: Chicago, IL  
@@ -297,7 +297,7 @@ Location: Detroit, MI
 
 | Item | Value |
 |---|---|
-| Last update | December 25, 2026 at 07:10 AM |
+| Last update | December 25, 2026 at 07:08 PM |
 | Daily location | Phoenix |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

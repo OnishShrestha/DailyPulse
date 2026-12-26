@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 44.0 °F |
-| Feels Like | 39.9 °F |
-| Humidity | 86% |
-| Wind | 4.0 mph |
+| Temperature | 45.4 °F |
+| Feels Like | 36.0 °F |
+| Humidity | 80% |
+| Wind | 16.3 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,21 +142,21 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **Portland Trail Blazers** vs **Washington Wizards**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-26T18:00Z  
 Venue: Capital One Arena  
 Location: Washington, DC  
 
 ---
 **Charlotte Hornets** vs **Atlanta Hawks**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-26T20:30Z  
 Venue: State Farm Arena  
 Location: Atlanta, GA  
 
 ---
 **Indiana Pacers** vs **Utah Jazz**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-26T22:00Z  
 Venue: Delta Center  
 Location: Salt Lake City, UT  
@@ -200,7 +200,7 @@ Location: Inglewood, CA
 
 ## 🏈 NFL
 **Cincinnati Bengals** vs **Indianapolis Colts**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-26T21:30Z  
 Venue: Lucas Oil Stadium  
 Location: Indianapolis, IN  
@@ -318,7 +318,7 @@ Location: Detroit, MI
 
 | Item | Value |
 |---|---|
-| Last update | December 26, 2026 at 05:53 PM |
+| Last update | December 26, 2026 at 10:37 PM |
 | Daily location | Seattle |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

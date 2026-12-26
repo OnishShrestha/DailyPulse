@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 40.1 °F |
-| Feels Like | 33.9 °F |
-| Humidity | 75% |
-| Wind | 5.9 mph |
+| Temperature | 44.0 °F |
+| Feels Like | 39.9 °F |
+| Humidity | 86% |
+| Wind | 4.0 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,39 +141,60 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**San Antonio Spurs** vs **New York Knicks**  
-Status: Final  
-Time: 2026-12-25T17:00Z  
-Venue: Madison Square Garden  
-Location: New York, NY  
+**Portland Trail Blazers** vs **Washington Wizards**  
+Status: Scheduled  
+Time: 2026-12-26T18:00Z  
+Venue: Capital One Arena  
+Location: Washington, DC  
 
 ---
-**Miami Heat** vs **Boston Celtics**  
-Status: Final  
-Time: 2026-12-25T19:30Z  
-Venue: TD Garden  
-Location: Boston, MA  
+**Charlotte Hornets** vs **Atlanta Hawks**  
+Status: Scheduled  
+Time: 2026-12-26T20:30Z  
+Venue: State Farm Arena  
+Location: Atlanta, GA  
 
 ---
-**Philadelphia 76ers** vs **Los Angeles Lakers**  
-Status: Final  
-Time: 2026-12-25T22:00Z  
-Venue: crypto.com Arena  
-Location: Los Angeles, CA  
+**Indiana Pacers** vs **Utah Jazz**  
+Status: Scheduled  
+Time: 2026-12-26T22:00Z  
+Venue: Delta Center  
+Location: Salt Lake City, UT  
 
 ---
-**Oklahoma City Thunder** vs **Minnesota Timberwolves**  
-Status: Final  
-Time: 2026-12-26T01:00Z  
-Venue: Target Center  
-Location: Minneapolis, MN  
+**New Orleans Pelicans** vs **Brooklyn Nets**  
+Status: Scheduled  
+Time: 2026-12-26T23:00Z  
+Venue: Barclays Center  
+Location: Brooklyn, NY  
 
 ---
-**Denver Nuggets** vs **Golden State Warriors**  
-Status: Final  
-Time: 2026-12-26T03:30Z  
-Venue: Chase Center  
-Location: San Francisco, CA  
+**Toronto Raptors** vs **Orlando Magic**  
+Status: Scheduled  
+Time: 2026-12-27T00:00Z  
+Venue: Kia Center  
+Location: Orlando, FL  
+
+---
+**Detroit Pistons** vs **Chicago Bulls**  
+Status: Scheduled  
+Time: 2026-12-27T01:00Z  
+Venue: United Center  
+Location: Chicago, IL  
+
+---
+**Phoenix Suns** vs **Dallas Mavericks**  
+Status: Scheduled  
+Time: 2026-12-27T01:00Z  
+Venue: American Airlines Center  
+Location: Dallas, TX  
+
+---
+**Memphis Grizzlies** vs **LA Clippers**  
+Status: Scheduled  
+Time: 2026-12-27T03:30Z  
+Venue: Intuit Dome  
+Location: Inglewood, CA  
 
 ---
 
@@ -297,7 +318,7 @@ Location: Detroit, MI
 
 | Item | Value |
 |---|---|
-| Last update | December 26, 2026 at 06:50 AM |
+| Last update | December 26, 2026 at 05:53 PM |
 | Daily location | Seattle |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

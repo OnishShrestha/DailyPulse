@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Phoenix, Arizona
+### Seattle, Washington
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 62.2 °F |
-| Feels Like | 56.0 °F |
-| Humidity | 16% |
-| Wind | 1.1 mph |
+| Temperature | 40.1 °F |
+| Feels Like | 33.9 °F |
+| Humidity | 75% |
+| Wind | 5.9 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -156,21 +156,21 @@ Location: Boston, MA
 
 ---
 **Philadelphia 76ers** vs **Los Angeles Lakers**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-25T22:00Z  
 Venue: crypto.com Arena  
 Location: Los Angeles, CA  
 
 ---
 **Oklahoma City Thunder** vs **Minnesota Timberwolves**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-26T01:00Z  
 Venue: Target Center  
 Location: Minneapolis, MN  
 
 ---
 **Denver Nuggets** vs **Golden State Warriors**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-26T03:30Z  
 Venue: Chase Center  
 Location: San Francisco, CA  
@@ -178,34 +178,6 @@ Location: San Francisco, CA
 ---
 
 ## 🏈 NFL
-**Buffalo Bills** vs **Denver Broncos**  
-Status: Halftime  
-Time: 2026-12-25T21:30Z  
-Venue: Empower Field at Mile High  
-Location: Denver, CO  
-
----
-**Green Bay Packers** vs **Chicago Bears**  
-Status: Final  
-Time: 2026-12-25T18:00Z  
-Venue: Soldier Field  
-Location: Chicago, IL  
-
----
-**Los Angeles Rams** vs **Seattle Seahawks**  
-Status: Scheduled  
-Time: 2026-12-26T01:15Z  
-Venue: Lumen Field  
-Location: Seattle, WA  
-
----
-**Houston Texans** vs **Philadelphia Eagles**  
-Status: Final  
-Time: 2026-12-25T01:15Z  
-Venue: Lincoln Financial Field  
-Location: Philadelphia, PA  
-
----
 **Cincinnati Bengals** vs **Indianapolis Colts**  
 Status: Scheduled  
 Time: 2026-12-26T21:30Z  
@@ -218,6 +190,34 @@ Status: Scheduled
 Time: 2026-12-27T01:00Z  
 Venue: U.S. Bank Stadium  
 Location: Minneapolis, MN  
+
+---
+**Houston Texans** vs **Philadelphia Eagles**  
+Status: Final  
+Time: 2026-12-25T01:15Z  
+Venue: Lincoln Financial Field  
+Location: Philadelphia, PA  
+
+---
+**Green Bay Packers** vs **Chicago Bears**  
+Status: Final  
+Time: 2026-12-25T18:00Z  
+Venue: Soldier Field  
+Location: Chicago, IL  
+
+---
+**Buffalo Bills** vs **Denver Broncos**  
+Status: Final  
+Time: 2026-12-25T21:30Z  
+Venue: Empower Field at Mile High  
+Location: Denver, CO  
+
+---
+**Los Angeles Rams** vs **Seattle Seahawks**  
+Status: Final  
+Time: 2026-12-26T01:15Z  
+Venue: Lumen Field  
+Location: Seattle, WA  
 
 ---
 **Tampa Bay Buccaneers** vs **Atlanta Falcons**  
@@ -297,8 +297,8 @@ Location: Detroit, MI
 
 | Item | Value |
 |---|---|
-| Last update | December 25, 2026 at 11:16 PM |
-| Daily location | Phoenix |
+| Last update | December 26, 2026 at 06:50 AM |
+| Daily location | Seattle |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 43.3 °F |
-| Feels Like | 37.5 °F |
-| Humidity | 79% |
-| Wind | 6.7 mph |
+| Temperature | 36.3 °F |
+| Feels Like | 30.5 °F |
+| Humidity | 85% |
+| Wind | 4.7 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,7 +142,7 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **Oklahoma City Thunder** vs **Houston Rockets**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-27T20:30Z  
 Venue: Toyota Center (Houston)  
 Location: Houston, TX  
@@ -227,60 +227,60 @@ Location: Los Angeles, CA
 ---
 
 ## 🏈 NFL
-**Tampa Bay Buccaneers** vs **Atlanta Falcons**  
-Status: In Progress  
-Time: 2026-12-27T18:00Z  
-Venue: Mercedes-Benz Stadium  
-Location: Atlanta, GA  
-
----
-**Los Angeles Chargers** vs **Miami Dolphins**  
-Status: In Progress  
-Time: 2026-12-27T18:00Z  
-Venue: Hard Rock Stadium  
-Location: Miami Gardens, FL  
-
----
-**Arizona Cardinals** vs **New Orleans Saints**  
-Status: In Progress  
-Time: 2026-12-27T18:00Z  
-Venue: Caesars Superdome  
-Location: New Orleans, LA  
-
----
-**New England Patriots** vs **New York Jets**  
-Status: In Progress  
-Time: 2026-12-27T18:00Z  
-Venue: MetLife Stadium  
-Location: East Rutherford, NJ  
-
----
-**Carolina Panthers** vs **Pittsburgh Steelers**  
-Status: In Progress  
-Time: 2026-12-27T18:00Z  
-Venue: Acrisure Stadium  
-Location: Pittsburgh, PA  
-
----
-**Cleveland Browns** vs **Baltimore Ravens**  
-Status: In Progress  
-Time: 2026-12-27T18:00Z  
-Venue: M&T Bank Stadium  
-Location: Baltimore, MD  
-
----
 **Tennessee Titans** vs **Las Vegas Raiders**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-27T21:05Z  
 Venue: Allegiant Stadium  
 Location: Las Vegas, NV  
 
 ---
 **San Francisco 49ers** vs **Kansas City Chiefs**  
-Status: Scheduled  
+Status: Halftime  
 Time: 2026-12-27T21:25Z  
 Venue: Arrowhead Stadium  
 Location: Kansas City, MO  
+
+---
+**Tampa Bay Buccaneers** vs **Atlanta Falcons**  
+Status: Final  
+Time: 2026-12-27T18:00Z  
+Venue: Mercedes-Benz Stadium  
+Location: Atlanta, GA  
+
+---
+**Los Angeles Chargers** vs **Miami Dolphins**  
+Status: Final  
+Time: 2026-12-27T18:00Z  
+Venue: Hard Rock Stadium  
+Location: Miami Gardens, FL  
+
+---
+**Arizona Cardinals** vs **New Orleans Saints**  
+Status: Final  
+Time: 2026-12-27T18:00Z  
+Venue: Caesars Superdome  
+Location: New Orleans, LA  
+
+---
+**New England Patriots** vs **New York Jets**  
+Status: Final  
+Time: 2026-12-27T18:00Z  
+Venue: MetLife Stadium  
+Location: East Rutherford, NJ  
+
+---
+**Carolina Panthers** vs **Pittsburgh Steelers**  
+Status: Final  
+Time: 2026-12-27T18:00Z  
+Venue: Acrisure Stadium  
+Location: Pittsburgh, PA  
+
+---
+**Cleveland Browns** vs **Baltimore Ravens**  
+Status: Final  
+Time: 2026-12-27T18:00Z  
+Venue: M&T Bank Stadium  
+Location: Baltimore, MD  
 
 ---
 **Jacksonville Jaguars** vs **Dallas Cowboys**  
@@ -346,7 +346,7 @@ Location: Detroit, MI
 
 | Item | Value |
 |---|---|
-| Last update | December 27, 2026 at 06:18 PM |
+| Last update | December 27, 2026 at 10:45 PM |
 | Daily location | Chicago |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

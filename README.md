@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 34.9 °F |
-| Feels Like | 28.6 °F |
-| Humidity | 77% |
-| Wind | 4.7 mph |
+| Temperature | 43.3 °F |
+| Feels Like | 37.5 °F |
+| Humidity | 79% |
+| Wind | 6.7 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,101 +141,129 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**Portland Trail Blazers** vs **Washington Wizards**  
-Status: Final  
-Time: 2026-12-26T18:00Z  
-Venue: Capital One Arena  
-Location: Washington, DC  
+**Oklahoma City Thunder** vs **Houston Rockets**  
+Status: Scheduled  
+Time: 2026-12-27T20:30Z  
+Venue: Toyota Center (Houston)  
+Location: Houston, TX  
 
 ---
-**Charlotte Hornets** vs **Atlanta Hawks**  
-Status: Final  
-Time: 2026-12-26T20:30Z  
-Venue: State Farm Arena  
-Location: Atlanta, GA  
+**Washington Wizards** vs **Cleveland Cavaliers**  
+Status: Scheduled  
+Time: 2026-12-27T23:00Z  
+Venue: Rocket Arena  
+Location: Cleveland, OH  
 
 ---
-**Indiana Pacers** vs **Utah Jazz**  
-Status: Final  
-Time: 2026-12-26T22:00Z  
-Venue: Delta Center  
-Location: Salt Lake City, UT  
+**Charlotte Hornets** vs **Miami Heat**  
+Status: Scheduled  
+Time: 2026-12-27T23:00Z  
+Venue: Kaseya Center  
+Location: Miami, FL  
 
 ---
-**New Orleans Pelicans** vs **Brooklyn Nets**  
-Status: Final  
-Time: 2026-12-26T23:00Z  
-Venue: Barclays Center  
-Location: Brooklyn, NY  
+**Brooklyn Nets** vs **New York Knicks**  
+Status: Scheduled  
+Time: 2026-12-27T23:00Z  
+Venue: Madison Square Garden  
+Location: New York, NY  
 
 ---
-**Toronto Raptors** vs **Orlando Magic**  
-Status: Final  
-Time: 2026-12-27T00:00Z  
+**Milwaukee Bucks** vs **Orlando Magic**  
+Status: Scheduled  
+Time: 2026-12-27T23:00Z  
 Venue: Kia Center  
 Location: Orlando, FL  
 
 ---
-**Detroit Pistons** vs **Chicago Bulls**  
-Status: Final  
-Time: 2026-12-27T01:00Z  
-Venue: United Center  
-Location: Chicago, IL  
+**Utah Jazz** vs **Sacramento Kings**  
+Status: Scheduled  
+Time: 2026-12-27T23:00Z  
+Venue: Golden 1 Center  
+Location: Sacramento, CA  
 
 ---
-**Phoenix Suns** vs **Dallas Mavericks**  
-Status: Final  
-Time: 2026-12-27T01:00Z  
-Venue: American Airlines Center  
-Location: Dallas, TX  
+**Portland Trail Blazers** vs **Detroit Pistons**  
+Status: Scheduled  
+Time: 2026-12-28T00:00Z  
+Venue: Little Caesars Arena  
+Location: Detroit, MI  
 
 ---
-**Memphis Grizzlies** vs **LA Clippers**  
-Status: Final  
-Time: 2026-12-27T03:30Z  
+**Atlanta Hawks** vs **San Antonio Spurs**  
+Status: Scheduled  
+Time: 2026-12-28T00:00Z  
+Venue: Frost Bank Center  
+Location: San Antonio, TX  
+
+---
+**Indiana Pacers** vs **Denver Nuggets**  
+Status: Scheduled  
+Time: 2026-12-28T01:00Z  
+Venue: Ball Arena  
+Location: Denver, CO  
+
+---
+**Minnesota Timberwolves** vs **Golden State Warriors**  
+Status: Scheduled  
+Time: 2026-12-28T01:30Z  
+Venue: Chase Center  
+Location: San Francisco, CA  
+
+---
+**Philadelphia 76ers** vs **LA Clippers**  
+Status: Scheduled  
+Time: 2026-12-28T02:00Z  
 Venue: Intuit Dome  
 Location: Inglewood, CA  
+
+---
+**Memphis Grizzlies** vs **Los Angeles Lakers**  
+Status: Scheduled  
+Time: 2026-12-28T02:00Z  
+Venue: crypto.com Arena  
+Location: Los Angeles, CA  
 
 ---
 
 ## 🏈 NFL
 **Tampa Bay Buccaneers** vs **Atlanta Falcons**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-27T18:00Z  
 Venue: Mercedes-Benz Stadium  
 Location: Atlanta, GA  
 
 ---
 **Los Angeles Chargers** vs **Miami Dolphins**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-27T18:00Z  
 Venue: Hard Rock Stadium  
 Location: Miami Gardens, FL  
 
 ---
 **Arizona Cardinals** vs **New Orleans Saints**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-27T18:00Z  
 Venue: Caesars Superdome  
 Location: New Orleans, LA  
 
 ---
 **New England Patriots** vs **New York Jets**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-27T18:00Z  
 Venue: MetLife Stadium  
 Location: East Rutherford, NJ  
 
 ---
 **Carolina Panthers** vs **Pittsburgh Steelers**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-27T18:00Z  
 Venue: Acrisure Stadium  
 Location: Pittsburgh, PA  
 
 ---
 **Cleveland Browns** vs **Baltimore Ravens**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-27T18:00Z  
 Venue: M&T Bank Stadium  
 Location: Baltimore, MD  
@@ -318,7 +346,7 @@ Location: Detroit, MI
 
 | Item | Value |
 |---|---|
-| Last update | December 27, 2026 at 06:42 AM |
+| Last update | December 27, 2026 at 06:18 PM |
 | Daily location | Chicago |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

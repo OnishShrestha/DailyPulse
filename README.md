@@ -16,11 +16,11 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 46.8 °F |
-| Feels Like | 39.1 °F |
-| Humidity | 76% |
-| Wind | 12.4 mph |
-| Precipitation | 0.008 in |
+| Temperature | 44.8 °F |
+| Feels Like | 40.9 °F |
+| Humidity | 90% |
+| Wind | 4.5 mph |
+| Precipitation | 0.0 in |
 
 ---
 
@@ -142,28 +142,28 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **New Orleans Pelicans** vs **Toronto Raptors**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-29T00:30Z  
 Venue: Scotiabank Arena  
 Location: Toronto, ON  
 
 ---
 **Cleveland Cavaliers** vs **Boston Celtics**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-29T01:00Z  
 Venue: TD Garden  
 Location: Boston, MA  
 
 ---
 **Golden State Warriors** vs **Phoenix Suns**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-29T02:00Z  
 Venue: Mortgage Matchup Center  
 Location: Phoenix, AZ  
 
 ---
 **Minnesota Timberwolves** vs **Denver Nuggets**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-29T03:30Z  
 Venue: Ball Arena  
 Location: Denver, CO  
@@ -171,13 +171,6 @@ Location: Denver, CO
 ---
 
 ## 🏈 NFL
-**New York Giants** vs **Detroit Lions**  
-Status: In Progress  
-Time: 2026-12-29T01:15Z  
-Venue: Ford Field  
-Location: Detroit, MI  
-
----
 **Houston Texans** vs **Philadelphia Eagles**  
 Status: Final  
 Time: 2026-12-25T01:15Z  
@@ -283,6 +276,13 @@ Venue: AT&T Stadium
 Location: Arlington, TX  
 
 ---
+**New York Giants** vs **Detroit Lions**  
+Status: Final  
+Time: 2026-12-29T01:15Z  
+Venue: Ford Field  
+Location: Detroit, MI  
+
+---
 
 ---
 
@@ -290,7 +290,7 @@ Location: Arlington, TX
 
 | Item | Value |
 |---|---|
-| Last update | December 29, 2026 at 02:08 AM |
+| Last update | December 29, 2026 at 07:47 AM |
 | Daily location | Seattle |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

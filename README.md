@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 44.8 °F |
-| Feels Like | 40.9 °F |
-| Humidity | 90% |
-| Wind | 4.5 mph |
+| Temperature | 50.6 °F |
+| Feels Like | 44.4 °F |
+| Humidity | 66% |
+| Wind | 8.9 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,32 +141,67 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**New Orleans Pelicans** vs **Toronto Raptors**  
-Status: Final  
-Time: 2026-12-29T00:30Z  
-Venue: Scotiabank Arena  
-Location: Toronto, ON  
+**Chicago Bulls** vs **Atlanta Hawks**  
+Status: Scheduled  
+Time: 2026-12-30T00:00Z  
+Venue: State Farm Arena  
+Location: Atlanta, GA  
 
 ---
-**Cleveland Cavaliers** vs **Boston Celtics**  
-Status: Final  
-Time: 2026-12-29T01:00Z  
-Venue: TD Garden  
-Location: Boston, MA  
+**Orlando Magic** vs **Charlotte Hornets**  
+Status: Scheduled  
+Time: 2026-12-30T00:00Z  
+Venue: Spectrum Center  
+Location: Charlotte, NC  
 
 ---
-**Golden State Warriors** vs **Phoenix Suns**  
-Status: Final  
-Time: 2026-12-29T02:00Z  
-Venue: Mortgage Matchup Center  
-Location: Phoenix, AZ  
+**LA Clippers** vs **Indiana Pacers**  
+Status: Scheduled  
+Time: 2026-12-30T00:00Z  
+Venue: Gainbridge Fieldhouse  
+Location: Indianapolis, IN  
 
 ---
-**Minnesota Timberwolves** vs **Denver Nuggets**  
-Status: Final  
-Time: 2026-12-29T03:30Z  
-Venue: Ball Arena  
-Location: Denver, CO  
+**Miami Heat** vs **Dallas Mavericks**  
+Status: Scheduled  
+Time: 2026-12-30T01:00Z  
+Venue: American Airlines Center  
+Location: Dallas, TX  
+
+---
+**San Antonio Spurs** vs **Memphis Grizzlies**  
+Status: Scheduled  
+Time: 2026-12-30T01:00Z  
+Venue: FedExForum  
+Location: Memphis, TN  
+
+---
+**Milwaukee Bucks** vs **Oklahoma City Thunder**  
+Status: Scheduled  
+Time: 2026-12-30T01:00Z  
+Venue: Paycom Center  
+Location: Oklahoma City, OK  
+
+---
+**Brooklyn Nets** vs **Portland Trail Blazers**  
+Status: Scheduled  
+Time: 2026-12-30T03:00Z  
+Venue: Moda Center  
+Location: Portland, OR  
+
+---
+**Philadelphia 76ers** vs **Sacramento Kings**  
+Status: Scheduled  
+Time: 2026-12-30T03:00Z  
+Venue: Golden 1 Center  
+Location: Sacramento, CA  
+
+---
+**Houston Rockets** vs **Los Angeles Lakers**  
+Status: Scheduled  
+Time: 2026-12-30T03:30Z  
+Venue: crypto.com Arena  
+Location: Los Angeles, CA  
 
 ---
 
@@ -290,7 +325,7 @@ Location: Detroit, MI
 
 | Item | Value |
 |---|---|
-| Last update | December 29, 2026 at 07:47 AM |
+| Last update | December 29, 2026 at 08:34 PM |
 | Daily location | Seattle |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

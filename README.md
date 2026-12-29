@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Miami, Florida
+### Seattle, Washington
 
 🇺🇸 USA
 
@@ -16,11 +16,11 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 61.4 °F |
-| Feels Like | 60.1 °F |
-| Humidity | 74% |
-| Wind | 5.3 mph |
-| Precipitation | 0.0 in |
+| Temperature | 46.8 °F |
+| Feels Like | 39.1 °F |
+| Humidity | 76% |
+| Wind | 12.4 mph |
+| Precipitation | 0.008 in |
 
 ---
 
@@ -142,14 +142,14 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **New Orleans Pelicans** vs **Toronto Raptors**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-29T00:30Z  
 Venue: Scotiabank Arena  
 Location: Toronto, ON  
 
 ---
 **Cleveland Cavaliers** vs **Boston Celtics**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-29T01:00Z  
 Venue: TD Garden  
 Location: Boston, MA  
@@ -172,7 +172,7 @@ Location: Denver, CO
 
 ## 🏈 NFL
 **New York Giants** vs **Detroit Lions**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-29T01:15Z  
 Venue: Ford Field  
 Location: Detroit, MI  
@@ -290,8 +290,8 @@ Location: Arlington, TX
 
 | Item | Value |
 |---|---|
-| Last update | December 28, 2026 at 11:08 PM |
-| Daily location | Miami |
+| Last update | December 29, 2026 at 02:08 AM |
+| Daily location | Seattle |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

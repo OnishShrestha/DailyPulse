@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 50.7 °F |
-| Feels Like | 43.6 °F |
-| Humidity | 38% |
-| Wind | 5.9 mph |
+| Temperature | 65.8 °F |
+| Feels Like | 60.7 °F |
+| Humidity | 33% |
+| Wind | 5.3 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,67 +141,46 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**Chicago Bulls** vs **Atlanta Hawks**  
-Status: Final  
-Time: 2026-12-30T00:00Z  
-Venue: State Farm Arena  
-Location: Atlanta, GA  
+**New Orleans Pelicans** vs **Detroit Pistons**  
+Status: Scheduled  
+Time: 2026-12-31T00:00Z  
+Venue: Little Caesars Arena  
+Location: Detroit, MI  
 
 ---
-**Orlando Magic** vs **Charlotte Hornets**  
-Status: Final  
-Time: 2026-12-30T00:00Z  
-Venue: Spectrum Center  
-Location: Charlotte, NC  
+**Washington Wizards** vs **Toronto Raptors**  
+Status: Scheduled  
+Time: 2026-12-31T00:30Z  
+Venue: Scotiabank Arena  
+Location: Toronto, ON  
 
 ---
-**LA Clippers** vs **Indiana Pacers**  
-Status: Final  
-Time: 2026-12-30T00:00Z  
-Venue: Gainbridge Fieldhouse  
-Location: Indianapolis, IN  
+**Boston Celtics** vs **Chicago Bulls**  
+Status: Scheduled  
+Time: 2026-12-31T01:00Z  
+Venue: United Center  
+Location: Chicago, IL  
 
 ---
-**Miami Heat** vs **Dallas Mavericks**  
-Status: Final  
-Time: 2026-12-30T01:00Z  
-Venue: American Airlines Center  
-Location: Dallas, TX  
+**Philadelphia 76ers** vs **Phoenix Suns**  
+Status: Scheduled  
+Time: 2026-12-31T02:00Z  
+Venue: Mortgage Matchup Center  
+Location: Phoenix, AZ  
 
 ---
-**San Antonio Spurs** vs **Memphis Grizzlies**  
-Status: Final  
-Time: 2026-12-30T01:00Z  
-Venue: FedExForum  
-Location: Memphis, TN  
+**New York Knicks** vs **Utah Jazz**  
+Status: Scheduled  
+Time: 2026-12-31T02:00Z  
+Venue: Delta Center  
+Location: Salt Lake City, UT  
 
 ---
-**Milwaukee Bucks** vs **Oklahoma City Thunder**  
-Status: Final  
-Time: 2026-12-30T01:00Z  
-Venue: Paycom Center  
-Location: Oklahoma City, OK  
-
----
-**Brooklyn Nets** vs **Portland Trail Blazers**  
-Status: Final  
-Time: 2026-12-30T03:00Z  
-Venue: Moda Center  
-Location: Portland, OR  
-
----
-**Philadelphia 76ers** vs **Sacramento Kings**  
-Status: Final  
-Time: 2026-12-30T03:00Z  
-Venue: Golden 1 Center  
-Location: Sacramento, CA  
-
----
-**Houston Rockets** vs **Los Angeles Lakers**  
-Status: Final  
-Time: 2026-12-30T03:30Z  
-Venue: crypto.com Arena  
-Location: Los Angeles, CA  
+**Houston Rockets** vs **Golden State Warriors**  
+Status: Scheduled  
+Time: 2026-12-31T03:00Z  
+Venue: Chase Center  
+Location: San Francisco, CA  
 
 ---
 
@@ -325,7 +304,7 @@ Location: Green Bay, WI
 
 | Item | Value |
 |---|---|
-| Last update | December 30, 2026 at 07:27 AM |
+| Last update | December 30, 2026 at 07:59 PM |
 | Daily location | Phoenix |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

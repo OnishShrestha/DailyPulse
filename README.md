@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 54.8 °F |
-| Feels Like | 47.5 °F |
-| Humidity | 36% |
-| Wind | 7.0 mph |
+| Temperature | 45.8 °F |
+| Feels Like | 39.7 °F |
+| Humidity | 70% |
+| Wind | 7.1 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,42 +142,42 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **New Orleans Pelicans** vs **Detroit Pistons**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-31T00:00Z  
 Venue: Little Caesars Arena  
 Location: Detroit, MI  
 
 ---
 **Washington Wizards** vs **Toronto Raptors**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-31T00:30Z  
 Venue: Scotiabank Arena  
 Location: Toronto, ON  
 
 ---
 **Boston Celtics** vs **Chicago Bulls**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-31T01:00Z  
 Venue: United Center  
 Location: Chicago, IL  
 
 ---
 **Philadelphia 76ers** vs **Phoenix Suns**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-31T02:00Z  
 Venue: Mortgage Matchup Center  
 Location: Phoenix, AZ  
 
 ---
 **New York Knicks** vs **Utah Jazz**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-31T02:00Z  
 Venue: Delta Center  
 Location: Salt Lake City, UT  
 
 ---
 **Houston Rockets** vs **Golden State Warriors**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-31T03:00Z  
 Venue: Chase Center  
 Location: San Francisco, CA  
@@ -304,7 +304,7 @@ Location: Green Bay, WI
 
 | Item | Value |
 |---|---|
-| Last update | December 31, 2026 at 12:18 AM |
+| Last update | December 31, 2026 at 07:31 AM |
 | Daily location | Dallas |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

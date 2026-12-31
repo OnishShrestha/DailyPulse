@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 58.4 °F |
-| Feels Like | 55.3 °F |
-| Humidity | 87% |
-| Wind | 10.7 mph |
+| Temperature | 60.3 °F |
+| Feels Like | 59.0 °F |
+| Humidity | 84% |
+| Wind | 7.0 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,42 +142,42 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **San Antonio Spurs** vs **Charlotte Hornets**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-31T18:00Z  
 Venue: Spectrum Center  
 Location: Charlotte, NC  
 
 ---
 **Milwaukee Bucks** vs **Atlanta Hawks**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-31T20:00Z  
 Venue: State Farm Arena  
 Location: Atlanta, GA  
 
 ---
 **LA Clippers** vs **Cleveland Cavaliers**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-31T20:00Z  
 Venue: Rocket Arena  
 Location: Cleveland, OH  
 
 ---
 **Orlando Magic** vs **Indiana Pacers**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-31T20:00Z  
 Venue: Gainbridge Fieldhouse  
 Location: Indianapolis, IN  
 
 ---
 **Denver Nuggets** vs **Minnesota Timberwolves**  
-Status: Scheduled  
+Status: Final  
 Time: 2026-12-31T21:00Z  
 Venue: Target Center  
 Location: Minneapolis, MN  
 
 ---
 **Brooklyn Nets** vs **Sacramento Kings**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-31T23:00Z  
 Venue: Golden 1 Center  
 Location: Sacramento, CA  
@@ -325,7 +325,7 @@ Location: Green Bay, WI
 
 | Item | Value |
 |---|---|
-| Last update | December 31, 2026 at 08:20 PM |
+| Last update | December 31, 2026 at 11:58 PM |
 | Daily location | Dallas |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

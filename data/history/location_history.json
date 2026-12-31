@@ -1038,5 +1038,13 @@
         "latitude": 33.4484,
         "longitude": -112.074,
         "timezone": "America/Phoenix"
+    },
+    "2026-12-31": {
+        "city": "Dallas",
+        "state": "Texas",
+        "country": "USA",
+        "latitude": 32.7767,
+        "longitude": -96.797,
+        "timezone": "America/Chicago"
     }
 }

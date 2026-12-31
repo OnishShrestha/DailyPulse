@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Phoenix, Arizona
+### Dallas, Texas
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 65.8 °F |
-| Feels Like | 60.7 °F |
-| Humidity | 33% |
-| Wind | 5.3 mph |
+| Temperature | 54.8 °F |
+| Feels Like | 47.5 °F |
+| Humidity | 36% |
+| Wind | 7.0 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -142,7 +142,7 @@ Location: Fort Myers, Florida
 
 ## 🏀 NBA
 **New Orleans Pelicans** vs **Detroit Pistons**  
-Status: Scheduled  
+Status: In Progress  
 Time: 2026-12-31T00:00Z  
 Venue: Little Caesars Arena  
 Location: Detroit, MI  
@@ -304,8 +304,8 @@ Location: Green Bay, WI
 
 | Item | Value |
 |---|---|
-| Last update | December 30, 2026 at 07:59 PM |
-| Daily location | Phoenix |
+| Last update | December 31, 2026 at 12:18 AM |
+| Daily location | Dallas |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

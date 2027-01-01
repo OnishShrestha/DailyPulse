@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 32.7 °F |
-| Feels Like | 25.6 °F |
-| Humidity | 84% |
-| Wind | 6.7 mph |
+| Temperature | 56.8 °F |
+| Feels Like | 50.7 °F |
+| Humidity | 24% |
+| Wind | 1.7 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -141,67 +141,46 @@ Location: Fort Myers, Florida
 ---
 
 ## 🏀 NBA
-**San Antonio Spurs** vs **Charlotte Hornets**  
-Status: Final  
-Time: 2026-12-31T18:00Z  
-Venue: Spectrum Center  
-Location: Charlotte, NC  
+**San Antonio Spurs** vs **Washington Wizards**  
+Status: Scheduled  
+Time: 2027-01-01T22:00Z  
+Venue: Capital One Arena  
+Location: Washington, DC  
 
 ---
-**Milwaukee Bucks** vs **Atlanta Hawks**  
-Status: Final  
-Time: 2026-12-31T20:00Z  
-Venue: State Farm Arena  
-Location: Atlanta, GA  
+**Orlando Magic** vs **Detroit Pistons**  
+Status: Scheduled  
+Time: 2027-01-02T00:30Z  
+Venue: Little Caesars Arena  
+Location: Detroit, MI  
 
 ---
-**LA Clippers** vs **Cleveland Cavaliers**  
-Status: Final  
-Time: 2026-12-31T20:00Z  
-Venue: Rocket Arena  
-Location: Cleveland, OH  
+**LA Clippers** vs **Toronto Raptors**  
+Status: Scheduled  
+Time: 2027-01-02T00:30Z  
+Venue: Scotiabank Arena  
+Location: Toronto, ON  
 
 ---
-**Orlando Magic** vs **Indiana Pacers**  
-Status: Final  
-Time: 2026-12-31T20:00Z  
-Venue: Gainbridge Fieldhouse  
-Location: Indianapolis, IN  
+**Philadelphia 76ers** vs **Milwaukee Bucks**  
+Status: Scheduled  
+Time: 2027-01-02T01:00Z  
+Venue: Fiserv Forum  
+Location: Milwaukee, WI  
 
 ---
-**Denver Nuggets** vs **Minnesota Timberwolves**  
-Status: Final  
-Time: 2026-12-31T21:00Z  
-Venue: Target Center  
-Location: Minneapolis, MN  
+**Dallas Mavericks** vs **Houston Rockets**  
+Status: Scheduled  
+Time: 2027-01-02T01:30Z  
+Venue: Toyota Center (Houston)  
+Location: Houston, TX  
 
 ---
-**Brooklyn Nets** vs **Sacramento Kings**  
-Status: Final  
-Time: 2026-12-31T23:00Z  
-Venue: Golden 1 Center  
-Location: Sacramento, CA  
-
----
-**Los Angeles Lakers** vs **New Orleans Pelicans**  
-Status: Final  
-Time: 2027-01-01T01:00Z  
-Venue: Smoothie King Center  
-Location: New Orleans, LA  
-
----
-**Miami Heat** vs **Oklahoma City Thunder**  
-Status: Final  
-Time: 2027-01-01T01:00Z  
-Venue: Paycom Center  
-Location: Oklahoma City, OK  
-
----
-**New York Knicks** vs **Phoenix Suns**  
-Status: Final  
-Time: 2027-01-01T02:00Z  
-Venue: Mortgage Matchup Center  
-Location: Phoenix, AZ  
+**Boston Celtics** vs **Utah Jazz**  
+Status: Scheduled  
+Time: 2027-01-02T02:30Z  
+Venue: Delta Center  
+Location: Salt Lake City, UT  
 
 ---
 
@@ -325,7 +304,7 @@ Location: Green Bay, WI
 
 | Item | Value |
 |---|---|
-| Last update | January 01, 2027 at 07:45 AM |
+| Last update | January 01, 2027 at 08:37 PM |
 | Daily location | Atlanta |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

@@ -6,7 +6,7 @@
 
 ## 📍 Location of the Day
 
-### Dallas, Texas
+### Atlanta, Georgia
 
 🇺🇸 USA
 
@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 60.3 °F |
-| Feels Like | 59.0 °F |
+| Temperature | 32.7 °F |
+| Feels Like | 25.6 °F |
 | Humidity | 84% |
-| Wind | 7.0 mph |
+| Wind | 6.7 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -177,28 +177,28 @@ Location: Minneapolis, MN
 
 ---
 **Brooklyn Nets** vs **Sacramento Kings**  
-Status: In Progress  
+Status: Final  
 Time: 2026-12-31T23:00Z  
 Venue: Golden 1 Center  
 Location: Sacramento, CA  
 
 ---
 **Los Angeles Lakers** vs **New Orleans Pelicans**  
-Status: Scheduled  
+Status: Final  
 Time: 2027-01-01T01:00Z  
 Venue: Smoothie King Center  
 Location: New Orleans, LA  
 
 ---
 **Miami Heat** vs **Oklahoma City Thunder**  
-Status: Scheduled  
+Status: Final  
 Time: 2027-01-01T01:00Z  
 Venue: Paycom Center  
 Location: Oklahoma City, OK  
 
 ---
 **New York Knicks** vs **Phoenix Suns**  
-Status: Scheduled  
+Status: Final  
 Time: 2027-01-01T02:00Z  
 Venue: Mortgage Matchup Center  
 Location: Phoenix, AZ  
@@ -207,7 +207,7 @@ Location: Phoenix, AZ
 
 ## 🏈 NFL
 **Baltimore Ravens** vs **Cincinnati Bengals**  
-Status: Scheduled  
+Status: Final  
 Time: 2027-01-01T01:15Z  
 Venue: Paycor Stadium  
 Location: Cincinnati, OH  
@@ -325,8 +325,8 @@ Location: Green Bay, WI
 
 | Item | Value |
 |---|---|
-| Last update | December 31, 2026 at 11:58 PM |
-| Daily location | Dallas |
+| Last update | January 01, 2027 at 07:45 AM |
+| Daily location | Atlanta |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |
 | Updates per day | 3 |

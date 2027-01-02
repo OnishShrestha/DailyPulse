@@ -16,10 +16,10 @@
 
 | Metric | Value |
 |---|---:|
-| Temperature | 32.9 °F |
-| Feels Like | 27.5 °F |
-| Humidity | 72% |
-| Wind | 1.4 mph |
+| Temperature | 28.3 °F |
+| Feels Like | 21.8 °F |
+| Humidity | 83% |
+| Wind | 3.8 mph |
 | Precipitation | 0.0 in |
 
 ---
@@ -27,13 +27,6 @@
 ## 🏟️ Sports Dashboard
 
 ## ⚾ MLB
-**Cleveland Guardians** vs **Cincinnati Reds**  
-Status: Scheduled  
-Time: 2027-02-19T05:00Z  
-Venue: Goodyear Ballpark  
-Location: Goodyear, Arizona  
-
----
 **Toronto Blue Jays** vs **Pittsburgh Pirates**  
 Status: Scheduled  
 Time: 2027-02-19T18:05Z  
@@ -81,6 +74,13 @@ Status: Scheduled
 Time: 2027-02-19T19:35Z  
 Venue: Surprise Stadium  
 Location: Surprise, Arizona  
+
+---
+**Cleveland Guardians** vs **Cincinnati Reds**  
+Status: Scheduled  
+Time: 2027-02-19T20:05Z  
+Venue: Goodyear Ballpark  
+Location: Goodyear, Arizona  
 
 ---
 **Chicago Cubs** vs **Athletics**  
@@ -149,35 +149,35 @@ Location: Washington, DC
 
 ---
 **Orlando Magic** vs **Detroit Pistons**  
-Status: Scheduled  
+Status: Final  
 Time: 2027-01-02T00:30Z  
 Venue: Little Caesars Arena  
 Location: Detroit, MI  
 
 ---
 **LA Clippers** vs **Toronto Raptors**  
-Status: Scheduled  
+Status: Final  
 Time: 2027-01-02T00:30Z  
 Venue: Scotiabank Arena  
 Location: Toronto, ON  
 
 ---
 **Philadelphia 76ers** vs **Milwaukee Bucks**  
-Status: Scheduled  
+Status: Final  
 Time: 2027-01-02T01:00Z  
 Venue: Fiserv Forum  
 Location: Milwaukee, WI  
 
 ---
 **Dallas Mavericks** vs **Houston Rockets**  
-Status: Scheduled  
+Status: Final  
 Time: 2027-01-02T01:30Z  
 Venue: Toyota Center (Houston)  
 Location: Houston, TX  
 
 ---
 **Boston Celtics** vs **Utah Jazz**  
-Status: Scheduled  
+Status: Final  
 Time: 2027-01-02T02:30Z  
 Venue: Delta Center  
 Location: Salt Lake City, UT  
@@ -185,13 +185,6 @@ Location: Salt Lake City, UT
 ---
 
 ## 🏈 NFL
-**Baltimore Ravens** vs **Cincinnati Bengals**  
-Status: Final  
-Time: 2027-01-01T01:15Z  
-Venue: Paycor Stadium  
-Location: Cincinnati, OH  
-
----
 **Washington Commanders** vs **Jacksonville Jaguars**  
 Status: Scheduled  
 Time: 2027-01-02T21:30Z  
@@ -204,6 +197,13 @@ Status: Scheduled
 Time: 2027-01-03T01:00Z  
 Venue: SoFi Stadium  
 Location: Inglewood, CA  
+
+---
+**Baltimore Ravens** vs **Cincinnati Bengals**  
+Status: Final  
+Time: 2027-01-01T01:15Z  
+Venue: Paycor Stadium  
+Location: Cincinnati, OH  
 
 ---
 **New Orleans Saints** vs **Atlanta Falcons**  
@@ -304,7 +304,7 @@ Location: Green Bay, WI
 
 | Item | Value |
 |---|---|
-| Last update | January 02, 2027 at 12:26 AM |
+| Last update | January 02, 2027 at 07:19 AM |
 | Daily location | Boston |
 | Weather source | Open-Meteo |
 | Sports source | ESPN public scoreboard |

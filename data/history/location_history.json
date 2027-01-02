@@ -1054,5 +1054,13 @@
         "latitude": 33.749,
         "longitude": -84.388,
         "timezone": "America/New_York"
+    },
+    "2027-01-02": {
+        "city": "Boston",
+        "state": "Massachusetts",
+        "country": "USA",
+        "latitude": 42.3601,
+        "longitude": -71.0589,
+        "timezone": "America/New_York"
     }
 }
